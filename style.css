@@ -948,6 +948,68 @@ body.train-paused .puff {
   color: #C2CEE2;
 }
 
+.reels-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  background-color: #16213A;
+  border: 1px solid #2A3A5E;
+  padding: 4px;
+  border-radius: 999px;
+}
+
+.reels-tab {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #C2CEE2;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.reels-tab.is-active {
+  background-color: var(--gold);
+  color: #0B0E14;
+}
+
+.arrow-btn--dark {
+  background-color: #16213A;
+  border-color: #2A3A5E;
+  color: #F2F4F8;
+}
+
+.arrow-btn--dark:hover {
+  border-color: var(--gold);
+  background-color: #1E2C4C;
+}
+
+.reels-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 16px 20px;
+  margin-bottom: 22px;
+  background-color: #16213A;
+  border: 1px solid #2A3A5E;
+  border-radius: var(--radius-md);
+}
+
+.badge-tag--gold {
+  color: var(--gold);
+}
+
+.reels-banner p {
+  margin: 0;
+  font-size: 15px;
+  color: #C2CEE2;
+}
+
 .reels-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1422,7 +1484,8 @@ body.train-paused .puff {
     background: linear-gradient(180deg, rgba(8, 11, 18, 0.68) 0%, rgba(8, 11, 18, 0.42) 60%, transparent 86%);
   }
 
-  .sector-tabs {
+  .sector-tabs,
+  .reels-tabs {
     border-radius: var(--radius-md);
   }
 

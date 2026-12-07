@@ -20,8 +20,15 @@
   var carriagePrev = document.getElementById("carriage-prev");
   var carriageNext = document.getElementById("carriage-next");
 
+  var reelsTabs = Array.prototype.slice.call(document.querySelectorAll(".reels-tab[role='tab']"));
+  var reelsPanels = Array.prototype.slice.call(document.querySelectorAll(".reels-panel[role='tabpanel']"));
+  var reelsPrev = document.getElementById("reels-prev");
+  var reelsNext = document.getElementById("reels-next");
+  var reelsVideos = Array.prototype.slice.call(document.querySelectorAll("#reels video"));
+
   var activeStation = 0;
   var activeSector = 0;
+  var activeReelsGroup = 0;
 
   function setMenuOpen(open) {
     if (!navToggle || !mobileMenu) return;
@@ -139,6 +146,34 @@
     });
   }
 
+  function pauseAllReelsVideos(except) {
+    reelsVideos.forEach(function (video) {
+      if (video !== except && !video.paused) {
+        video.pause();
+      }
+    });
+  }
+
+  function selectReelsGroup(idx, moveFocus) {
+    if (!reelsTabs.length) return;
+    pauseAllReelsVideos(null);
+    activeReelsGroup = (idx + reelsTabs.length) % reelsTabs.length;
+    reelsTabs.forEach(function (tab, i) {
+      var selected = i === activeReelsGroup;
+      tab.classList.toggle("is-active", selected);
+      tab.setAttribute("aria-selected", String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      if (selected && moveFocus) tab.focus();
+    });
+    reelsPanels.forEach(function (panel, i) {
+      if (i === activeReelsGroup) {
+        panel.removeAttribute("hidden");
+      } else {
+        panel.setAttribute("hidden", "");
+      }
+    });
+  }
+
   if (navToggle) {
     navToggle.addEventListener("click", function () {
       var open = navToggle.getAttribute("aria-expanded") !== "true";
@@ -218,6 +253,39 @@
       selectSector(activeSector + 1, false);
     });
   }
+
+  reelsTabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () {
+      selectReelsGroup(i, false);
+    });
+    tab.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") {
+        e.preventDefault();
+        selectReelsGroup(i + 1, true);
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        selectReelsGroup(i - 1, true);
+      }
+    });
+  });
+
+  if (reelsPrev) {
+    reelsPrev.addEventListener("click", function () {
+      selectReelsGroup(activeReelsGroup - 1, false);
+    });
+  }
+
+  if (reelsNext) {
+    reelsNext.addEventListener("click", function () {
+      selectReelsGroup(activeReelsGroup + 1, false);
+    });
+  }
+
+  reelsVideos.forEach(function (video) {
+    video.addEventListener("play", function () {
+      pauseAllReelsVideos(video);
+    });
+  });
 
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && mobileMenu && !mobileMenu.hasAttribute("hidden")) {

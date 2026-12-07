@@ -426,51 +426,169 @@
     <!-- DURAK 04: KURGU & REELS VAGONU -->
     <section class="station station--twilight" id="reels" data-station="3" data-label="Reels Vagonu" aria-labelledby="reels-title">
       <div class="wrap">
-        <div class="station-head">
-          <p class="eyebrow eyebrow--gold">Durak 04 / 05 · Premiere Pro Kurgu ve Reels</p>
-          <h2 id="reels-title">Üç dikey Reels üretimi</h2>
-          <p class="station-lead">Ses senkronu, tempo kurgusu ve temiz tipografiyle hazırlanan oynatılabilir 9:16 videolar.</p>
+        <div class="station-head station-head--split">
+          <div>
+            <p class="eyebrow eyebrow--gold">Durak 04 / 05 · Premiere Pro Kurgu ve Reels</p>
+            <h2 id="reels-title">Dokuz dikey Reels üretimi</h2>
+            <p class="station-lead">Gastronomi, mekan, etkinlik, moda ve dijital ürün için ses senkronlu, oynatılabilir 9:16 video kurguları.</p>
+          </div>
+          <div class="carriage-controls" aria-label="Reels kategorisi seçimi">
+            <div class="reels-tabs" role="tablist" aria-label="Reels kategorisi">
+              <button class="reels-tab is-active" type="button" role="tab" id="tab-marka-mekan" aria-controls="panel-marka-mekan" aria-selected="true" tabindex="0">Marka &amp; Mekan</button>
+              <button class="reels-tab" type="button" role="tab" id="tab-moda-tekstil" aria-controls="panel-moda-tekstil" aria-selected="false" tabindex="-1">Moda &amp; Tekstil</button>
+              <button class="reels-tab" type="button" role="tab" id="tab-dijital-taki" aria-controls="panel-dijital-taki" aria-selected="false" tabindex="-1">Dijital &amp; Takı</button>
+            </div>
+            <div class="carriage-arrows">
+              <button class="arrow-btn arrow-btn--dark" id="reels-prev" type="button" aria-label="Önceki Reels grubu">‹</button>
+              <button class="arrow-btn arrow-btn--dark" id="reels-next" type="button" aria-label="Sonraki Reels grubu">›</button>
+            </div>
+          </div>
         </div>
 
-        <div class="reels-grid">
-          <article class="reel-card">
-            <div class="reel-frame">
-              <video controls playsinline preload="none" poster="assets/showcase/el-finans-reels-poster.jpg" width="720" height="1280">
-                <source src="assets/videos/el-finans-reels.mp4" type="video/mp4">
-              </video>
+        <div class="carriage-stage">
+          <!-- GRUP 1: MARKA & MEKAN -->
+          <div class="reels-panel" id="panel-marka-mekan" role="tabpanel" aria-labelledby="tab-marka-mekan">
+            <div class="reels-banner">
+              <span class="badge-tag badge-tag--gold">GASTRONOMİ · KAFE · ETKİNLİK</span>
+              <p>Yerel mekanlar ve sahne etkinlikleri için tempo odaklı kısa tanıtım ve lezzet kurguları.</p>
             </div>
-            <div class="reel-meta">
-              <span class="reel-tag">FINTEK · SESLİ</span>
-              <h3>EL Finans Tanıtım Reels</h3>
-              <p>26 saniye · Türkçe seslendirme ve ekran içi hareketli yazı senkronu.</p>
-            </div>
-          </article>
+            <div class="reels-grid">
+              <article class="reel-card">
+                <div class="reel-frame">
+                  <video controls playsinline preload="none" poster="assets/showcase/saf-antep-poster.jpg" width="720" height="1280">
+                    <source src="assets/videos/saf-antep-reels.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="reel-meta">
+                  <span class="reel-tag">GASTRONOMİ · HIZLI KURGU</span>
+                  <h3>Saf Antep Lezzet Kurgusu</h3>
+                  <p>15 saniye · Yakın plan ürün kesimleri, hızlı tempo ve iştah açan renk düzeni.</p>
+                </div>
+              </article>
 
-          <article class="reel-card">
-            <div class="reel-frame">
-              <video controls playsinline preload="none" poster="assets/showcase/lavante-model-poster.jpg" width="720" height="1280">
-                <source src="assets/videos/lavante-model-reels.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="reel-meta">
-              <span class="reel-tag">TAKI · RİTİM KURGU</span>
-              <h3>Lavante Model Çekimi Reels</h3>
-              <p>25 saniye · Yakın plan takı kesimleri ve sade vitrin başlık akışı.</p>
-            </div>
-          </article>
+              <article class="reel-card">
+                <div class="reel-frame">
+                  <video controls playsinline preload="none" poster="assets/showcase/kahve-evi-1919-poster.jpg" width="720" height="1280">
+                    <source src="assets/videos/kahve-evi-1919-reels.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="reel-meta">
+                  <span class="reel-tag">KAFE · MEKAN TANITIM</span>
+                  <h3>1919 Kahve Evi Tanıtımı</h3>
+                  <p>31 saniye · Barista ve vitrin akışıyla sıcak mekan atmosferi kurgusu.</p>
+                </div>
+              </article>
 
-          <article class="reel-card">
-            <div class="reel-frame">
-              <video controls playsinline preload="none" poster="assets/showcase/lavante-koleksiyon-poster.jpg" width="720" height="1280">
-                <source src="assets/videos/lavante-koleksiyon-reels.mp4" type="video/mp4">
-              </video>
+              <article class="reel-card">
+                <div class="reel-frame">
+                  <video controls playsinline preload="none" poster="assets/showcase/konser-promo-poster.jpg" width="720" height="1280">
+                    <source src="assets/videos/konser-promo-reels.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="reel-meta">
+                  <span class="reel-tag">ETKİNLİK · MOTION KURGU</span>
+                  <h3>Konser &amp; Sahne Tanıtımı</h3>
+                  <p>39 saniye · Sahne ışıkları, müzik senkronu ve hareketli sosyal medya grafikleri.</p>
+                </div>
+              </article>
             </div>
-            <div class="reel-meta">
-              <span class="reel-tag">KOLEKSİYON · ALTYAZI</span>
-              <h3>Lavante Koleksiyon Kurgusu</h3>
-              <p>28 saniye · Ürün geçişleri ve yüksek kontrastlı altyazı yerleşimi.</p>
+          </div>
+
+          <!-- GRUP 2: MODA & TEKSTİL -->
+          <div class="reels-panel" id="panel-moda-tekstil" role="tabpanel" aria-labelledby="tab-moda-tekstil" hidden>
+            <div class="reels-banner">
+              <span class="badge-tag badge-tag--gold">MODA · EDİTORYAL · ATÖLYE</span>
+              <p>Giyim markaları ve tekstil atölyeleri için stüdyo ışığı, renk geçişi ve hikaye kurguları.</p>
             </div>
-          </article>
+            <div class="reels-grid">
+              <article class="reel-card">
+                <div class="reel-frame">
+                  <video controls playsinline preload="none" poster="assets/showcase/ion-giyim-studyo-poster.jpg" width="720" height="1280">
+                    <source src="assets/videos/ion-giyim-studyo-reels.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="reel-meta">
+                  <span class="reel-tag">MODA · EDİTORYAL</span>
+                  <h3>ION Giyim Kampanya Kurgusu</h3>
+                  <p>19 saniye · Stüdyo ışığında koleksiyon akışı, ritmik geçişler ve marka başlığı.</p>
+                </div>
+              </article>
+
+              <article class="reel-card">
+                <div class="reel-frame">
+                  <video controls playsinline preload="none" poster="assets/showcase/ion-giyim-renk-poster.jpg" width="720" height="1280">
+                    <source src="assets/videos/ion-giyim-renk-reels.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="reel-meta">
+                  <span class="reel-tag">MODA · RENK GEÇİŞİ</span>
+                  <h3>ION Giyim Gece Koleksiyonu</h3>
+                  <p>16 saniye · Sıcak renk geçişleri, tempo vurgulu kesimler ve detay çekimleri.</p>
+                </div>
+              </article>
+
+              <article class="reel-card">
+                <div class="reel-frame">
+                  <video controls playsinline preload="none" poster="assets/showcase/tekstil-atolye-poster.jpg" width="720" height="1280">
+                    <source src="assets/videos/tekstil-atolye-reels.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="reel-meta">
+                  <span class="reel-tag">TEKSTİL · ATÖLYE &amp; MODEL</span>
+                  <h3>Tekstil Üretim ve Lookbook</h3>
+                  <p>16 saniye · Atölye dikim sahnelerinden model portresine uzanan kısa hikaye kurgusu.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- GRUP 3: DİJİTAL & TAKI -->
+          <div class="reels-panel" id="panel-dijital-taki" role="tabpanel" aria-labelledby="tab-dijital-taki" hidden>
+            <div class="reels-banner">
+              <span class="badge-tag badge-tag--gold">FİNTEK · E-TİCARET · TAKI</span>
+              <p>Seslendirmeli uygulama tanıtımları, yakın plan ürün kesimleri ve kontrastlı altyazı kurguları.</p>
+            </div>
+            <div class="reels-grid">
+              <article class="reel-card">
+                <div class="reel-frame">
+                  <video controls playsinline preload="none" poster="assets/showcase/el-finans-reels-poster.jpg" width="720" height="1280">
+                    <source src="assets/videos/el-finans-reels.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="reel-meta">
+                  <span class="reel-tag">FINTEK · SESLİ</span>
+                  <h3>EL Finans Tanıtım Reels</h3>
+                  <p>26 saniye · Türkçe seslendirme ve ekran içi hareketli yazı senkronu.</p>
+                </div>
+              </article>
+
+              <article class="reel-card">
+                <div class="reel-frame">
+                  <video controls playsinline preload="none" poster="assets/showcase/lavante-model-poster.jpg" width="720" height="1280">
+                    <source src="assets/videos/lavante-model-reels.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="reel-meta">
+                  <span class="reel-tag">TAKI · RİTİM KURGU</span>
+                  <h3>Lavante Model Çekimi Reels</h3>
+                  <p>25 saniye · Yakın plan takı kesimleri ve sade vitrin başlık akışı.</p>
+                </div>
+              </article>
+
+              <article class="reel-card">
+                <div class="reel-frame">
+                  <video controls playsinline preload="none" poster="assets/showcase/lavante-koleksiyon-poster.jpg" width="720" height="1280">
+                    <source src="assets/videos/lavante-koleksiyon-reels.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="reel-meta">
+                  <span class="reel-tag">KOLEKSİYON · ALTYAZI</span>
+                  <h3>Lavante Koleksiyon Kurgusu</h3>
+                  <p>28 saniye · Ürün geçişleri ve yüksek kontrastlı altyazı yerleşimi.</p>
+                </div>
+              </article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
