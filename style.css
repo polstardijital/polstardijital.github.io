@@ -1075,6 +1075,172 @@ body.train-paused .puff {
 }
 
 /* =========================================================
+   DURAK 05: HİZMETLER & TESLİM ROTASI (DARK POLSTAR)
+========================================================= */
+.station--night-board {
+  background-color: var(--bg-night);
+  color: var(--text-light);
+  border-top: 1px solid var(--border-night);
+}
+
+.station--night-board .station-lead {
+  color: var(--muted-night);
+}
+
+.board-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.departure-board {
+  background-color: var(--card-night);
+  border: 1px solid var(--border-night);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.board-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 24px;
+  background-color: #171E2E;
+  border-bottom: 1px solid var(--border-night);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+}
+
+.board-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.board-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-night);
+}
+
+.board-row:last-child {
+  border-bottom: none;
+}
+
+.row-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.line-code {
+  flex: none;
+  margin-top: 3px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(212, 180, 131, 0.35);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.board-row h3 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.board-row p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted-night);
+  max-width: 54ch;
+}
+
+.route-steps {
+  background-color: var(--card-night);
+  border: 1px solid var(--border-night);
+  border-radius: var(--radius-lg);
+  padding: 24px 26px;
+}
+
+.route-heading {
+  margin: 0 0 22px;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.route-list {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 24px;
+}
+
+.route-list::before {
+  content: "";
+  position: absolute;
+  left: 11px;
+  top: 10px;
+  bottom: 16px;
+  width: 2px;
+  background-color: rgba(212, 180, 131, 0.28);
+}
+
+.route-step {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.step-star {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #171E2E;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 12px;
+  display: grid;
+  place-items: center;
+  z-index: 1;
+}
+
+.step-num {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  margin-bottom: 3px;
+}
+
+.route-step h4 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.route-step p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted-night);
+}
+
+/* =========================================================
    SON DURAK: KUTUP YILDIZI GECE EKSPRESİ
 ========================================================= */
 .finale-content {
@@ -1265,7 +1431,8 @@ body.train-paused .puff {
 @media (max-width: 1023px) {
   .demo-grid,
   .poster-grid,
-  .reels-grid {
+  .reels-grid,
+  .board-layout {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -1354,6 +1521,10 @@ body.train-paused .puff {
 
   .poster-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .board-row {
+    padding: 18px;
   }
 
   .dock-dots {
