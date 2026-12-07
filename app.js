@@ -13,7 +13,7 @@
   var stations = Array.prototype.slice.call(document.querySelectorAll(".station"));
   var ttStops = Array.prototype.slice.call(document.querySelectorAll(".tt-stop"));
   var dockDots = Array.prototype.slice.call(document.querySelectorAll(".dock-dot"));
-  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-links a[data-nav-station]"));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-links a[data-nav-stations]"));
 
   var sectorTabs = Array.prototype.slice.call(document.querySelectorAll(".sector-tab[role='tab']"));
   var sectorPanels = Array.prototype.slice.call(document.querySelectorAll(".carriage-panel[role='tabpanel']"));
@@ -86,8 +86,8 @@
     });
 
     navLinks.forEach(function (link) {
-      var target = Number(link.getAttribute("data-nav-station"));
-      link.classList.toggle("is-current", target === index);
+      var targets = (link.getAttribute("data-nav-stations") || "").split(",").map(Number);
+      link.classList.toggle("is-current", targets.indexOf(index) !== -1);
     });
   }
 

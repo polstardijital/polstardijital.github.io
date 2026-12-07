@@ -187,6 +187,7 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   min-height: 40px;
   padding: 0 18px;
   border-radius: 999px;
@@ -197,6 +198,10 @@ button {
   white-space: nowrap;
   box-shadow: 0 4px 14px rgba(10, 24, 58, 0.18);
   transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.nav-cta-icon {
+  flex-shrink: 0;
 }
 
 .nav-cta:hover {
