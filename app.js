@@ -15,18 +15,18 @@
   var dockDots = Array.prototype.slice.call(document.querySelectorAll(".dock-dot"));
   var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-links a[data-nav-stations]"));
 
-  var sectorTabs = Array.prototype.slice.call(document.querySelectorAll(".sector-tab[role='tab']"));
-  var sectorPanels = Array.prototype.slice.call(document.querySelectorAll(".carriage-panel[role='tabpanel']"));
-  var carriagePrev = document.getElementById("carriage-prev");
-  var carriageNext = document.getElementById("carriage-next");
+  var pfCatTabs = Array.prototype.slice.call(document.querySelectorAll(".pf-cat-tab[role='tab']"));
+  var pfPanels = Array.prototype.slice.call(document.querySelectorAll(".pf-panel[role='tabpanel']"));
 
-  var reelsTabs = Array.prototype.slice.call(document.querySelectorAll(".reels-tab[role='tab']"));
+  var sectorTabs = Array.prototype.slice.call(document.querySelectorAll(".pf-subtab[data-social-group]"));
+  var sectorPanels = Array.prototype.slice.call(document.querySelectorAll(".carriage-panel[role='tabpanel']"));
+
+  var reelsTabs = Array.prototype.slice.call(document.querySelectorAll(".pf-subtab[data-reels-group]"));
   var reelsPanels = Array.prototype.slice.call(document.querySelectorAll(".reels-panel[role='tabpanel']"));
-  var reelsPrev = document.getElementById("reels-prev");
-  var reelsNext = document.getElementById("reels-next");
-  var reelsVideos = Array.prototype.slice.call(document.querySelectorAll("#reels video"));
+  var reelsVideos = Array.prototype.slice.call(document.querySelectorAll("#portfolyo video"));
 
   var activeStation = 0;
+  var activePfCat = 0;
   var activeSector = 0;
   var activeReelsGroup = 0;
 
@@ -128,22 +128,50 @@
     }
   }
 
-  function selectSector(idx, moveFocus) {
-    activeSector = (idx + sectorTabs.length) % sectorTabs.length;
-    sectorTabs.forEach(function (tab, i) {
-      var selected = i === activeSector;
+  function bindTabGroup(tabs, selectFn) {
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener("click", function () {
+        selectFn(i, false);
+      });
+      tab.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowRight") {
+          e.preventDefault();
+          selectFn(i + 1, true);
+        } else if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          selectFn(i - 1, true);
+        }
+      });
+    });
+  }
+
+  function activateTabPanel(tabs, panels, idx, moveFocus) {
+    if (!tabs.length) return 0;
+    var nextIdx = (idx + tabs.length) % tabs.length;
+    tabs.forEach(function (tab, i) {
+      var selected = i === nextIdx;
       tab.classList.toggle("is-active", selected);
       tab.setAttribute("aria-selected", String(selected));
       tab.tabIndex = selected ? 0 : -1;
       if (selected && moveFocus) tab.focus();
     });
-    sectorPanels.forEach(function (panel, i) {
-      if (i === activeSector) {
+    panels.forEach(function (panel, i) {
+      if (i === nextIdx) {
         panel.removeAttribute("hidden");
       } else {
         panel.setAttribute("hidden", "");
       }
     });
+    return nextIdx;
+  }
+
+  function selectPfCategory(idx, moveFocus) {
+    pauseAllReelsVideos(null);
+    activePfCat = activateTabPanel(pfCatTabs, pfPanels, idx, moveFocus);
+  }
+
+  function selectSector(idx, moveFocus) {
+    activeSector = activateTabPanel(sectorTabs, sectorPanels, idx, moveFocus);
   }
 
   function pauseAllReelsVideos(except) {
@@ -155,23 +183,8 @@
   }
 
   function selectReelsGroup(idx, moveFocus) {
-    if (!reelsTabs.length) return;
     pauseAllReelsVideos(null);
-    activeReelsGroup = (idx + reelsTabs.length) % reelsTabs.length;
-    reelsTabs.forEach(function (tab, i) {
-      var selected = i === activeReelsGroup;
-      tab.classList.toggle("is-active", selected);
-      tab.setAttribute("aria-selected", String(selected));
-      tab.tabIndex = selected ? 0 : -1;
-      if (selected && moveFocus) tab.focus();
-    });
-    reelsPanels.forEach(function (panel, i) {
-      if (i === activeReelsGroup) {
-        panel.removeAttribute("hidden");
-      } else {
-        panel.setAttribute("hidden", "");
-      }
-    });
+    activeReelsGroup = activateTabPanel(reelsTabs, reelsPanels, idx, moveFocus);
   }
 
   if (navToggle) {
@@ -227,59 +240,9 @@
     });
   }
 
-  sectorTabs.forEach(function (tab, i) {
-    tab.addEventListener("click", function () {
-      selectSector(i, false);
-    });
-    tab.addEventListener("keydown", function (e) {
-      if (e.key === "ArrowRight") {
-        e.preventDefault();
-        selectSector(i + 1, true);
-      } else if (e.key === "ArrowLeft") {
-        e.preventDefault();
-        selectSector(i - 1, true);
-      }
-    });
-  });
-
-  if (carriagePrev) {
-    carriagePrev.addEventListener("click", function () {
-      selectSector(activeSector - 1, false);
-    });
-  }
-
-  if (carriageNext) {
-    carriageNext.addEventListener("click", function () {
-      selectSector(activeSector + 1, false);
-    });
-  }
-
-  reelsTabs.forEach(function (tab, i) {
-    tab.addEventListener("click", function () {
-      selectReelsGroup(i, false);
-    });
-    tab.addEventListener("keydown", function (e) {
-      if (e.key === "ArrowRight") {
-        e.preventDefault();
-        selectReelsGroup(i + 1, true);
-      } else if (e.key === "ArrowLeft") {
-        e.preventDefault();
-        selectReelsGroup(i - 1, true);
-      }
-    });
-  });
-
-  if (reelsPrev) {
-    reelsPrev.addEventListener("click", function () {
-      selectReelsGroup(activeReelsGroup - 1, false);
-    });
-  }
-
-  if (reelsNext) {
-    reelsNext.addEventListener("click", function () {
-      selectReelsGroup(activeReelsGroup + 1, false);
-    });
-  }
+  bindTabGroup(pfCatTabs, selectPfCategory);
+  bindTabGroup(sectorTabs, selectSector);
+  bindTabGroup(reelsTabs, selectReelsGroup);
 
   reelsVideos.forEach(function (video) {
     video.addEventListener("play", function () {

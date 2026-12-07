@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#qr-menuler">Sunuma geç</a>
+  <a class="skip-link" href="#portfolyo">Sunuma geç</a>
 
   <header class="top-nav" id="top-nav">
     <div class="wrap nav-inner">
@@ -36,7 +36,7 @@
       </a>
 
       <nav class="nav-links" aria-label="Ana menü">
-        <a href="#qr-menuler" data-nav-stations="1,2,3">Portfolyo</a>
+        <a href="#portfolyo" data-nav-stations="1">Portfolyo</a>
       </nav>
 
       <div class="nav-right">
@@ -56,7 +56,7 @@
     </div>
 
     <div class="mobile-menu" id="mobile-menu" hidden>
-      <a href="#qr-menuler">Portfolyo</a>
+      <a href="#portfolyo">Portfolyo</a>
       <a href="mailto:polstardijital@gmail.com">polstardijital@gmail.com</a>
     </div>
   </header>
@@ -96,24 +96,16 @@
             </button>
             <button class="tt-stop" type="button" data-go="1">
               <span class="tt-dot"></span>
-              <span class="tt-code">02 · QR Menü</span>
+              <span class="tt-code">02 · Portfolyo</span>
             </button>
             <button class="tt-stop" type="button" data-go="2">
               <span class="tt-dot"></span>
-              <span class="tt-code">03 · Postlar</span>
-            </button>
-            <button class="tt-stop" type="button" data-go="3">
-              <span class="tt-dot"></span>
-              <span class="tt-code">04 · Reels</span>
-            </button>
-            <button class="tt-stop" type="button" data-go="4">
-              <span class="tt-dot"></span>
-              <span class="tt-code">05 · Tarife</span>
+              <span class="tt-code">03 · İletişim</span>
             </button>
           </div>
 
           <div class="hero-actions">
-            <a class="btn-light" href="#qr-menuler">İlk durağa geç →</a>
+            <a class="btn-light" href="#portfolyo">Portfolyoyu incele →</a>
             <button class="btn-ghost-light" id="train-motion-toggle" type="button" aria-pressed="true">
               Treni durdur
             </button>
@@ -258,436 +250,389 @@
       </div>
     </section>
 
-    <!-- DURAK 02: QR MENÜ DEMOLARI -->
-    <section class="station station--linen" id="qr-menuler" data-station="1" data-label="QR Menü Demoları" aria-labelledby="qr-title">
+    <!-- DURAK 02: BİRLEŞİK PORTFOLYO VİTRİNİ -->
+    <section class="station station--portfolio" id="portfolyo" data-station="1" data-label="Portfolyo" aria-labelledby="portfolio-title">
       <div class="wrap">
-        <div class="station-head">
-          <p class="eyebrow">Durak 02 / 05 · Canlı QR Menü Demoları</p>
-          <h2 id="qr-title">İki yerel işletme için düz kod QR menü</h2>
-          <p class="station-lead">
-            Hazır tema veya WordPress kurulumu olmadan temiz HTML, CSS ve JavaScript ile hazırlanmış, telefonda doğrudan açılan iki canlı önizleme.
-          </p>
+        <div class="pf-head">
+          <div class="pf-intro">
+            <p class="eyebrow">Durak 02 / 03 · Seçili Çalışmalar</p>
+            <h2 id="portfolio-title">Portfolyo</h2>
+            <p class="station-lead">
+              Kategori seçerek canlı QR menü demolarını, sosyal medya serilerini ve 9:16 Reels kurgularını inceleyin.
+            </p>
+          </div>
+
+          <div class="pf-cat-tabs" role="tablist" aria-label="Portfolyo kategorileri">
+            <button class="pf-cat-tab is-active" type="button" role="tab" id="pf-tab-qr" aria-controls="pf-panel-qr" data-pf-cat="qr" aria-selected="true" tabindex="0">
+              <span>QR Menü</span>
+              <span class="pf-count">02</span>
+            </button>
+            <button class="pf-cat-tab" type="button" role="tab" id="pf-tab-sosyal" aria-controls="pf-panel-sosyal" data-pf-cat="sosyal" aria-selected="false" tabindex="-1">
+              <span>Sosyal Medya</span>
+              <span class="pf-count">09</span>
+            </button>
+            <button class="pf-cat-tab" type="button" role="tab" id="pf-tab-reels" aria-controls="pf-panel-reels" data-pf-cat="reels" aria-selected="false" tabindex="-1">
+              <span>Reels &amp; Kurgu</span>
+              <span class="pf-count">09</span>
+            </button>
+            <!-- İleride Web Siteleri eklendiğinde: <button class="pf-cat-tab" type="button" role="tab" id="pf-tab-web" aria-controls="pf-panel-web" data-pf-cat="web" aria-selected="false" tabindex="-1"><span>Web Siteleri</span><span class="pf-count">01</span></button> -->
+          </div>
         </div>
 
-        <div class="demo-grid">
-          <article class="ticket-card">
-            <div class="ticket-media">
-              <img
-                src="assets/showcase/tane-kahve-cover.jpg"
-                srcset="assets/showcase/tane-kahve-cover-sm.jpg 480w, assets/showcase/tane-kahve-cover.jpg 960w"
-                sizes="(max-width: 767px) calc(100vw - 40px), 560px"
-                width="960"
-                height="536"
-                alt="Tane Kahve ve Fırın QR menü önizlemesi"
-                loading="lazy"
-                decoding="async">
-            </div>
-            <div class="ticket-body">
-              <div class="ticket-meta">
-                <span>PERON 01 · VEKTÖR KAFE MENÜSÜ</span>
-                <span>Rubik · DM Sans</span>
+        <!-- KATEGORİ 1: QR MENÜ DEMOLARI -->
+        <div class="pf-panel" id="pf-panel-qr" role="tabpanel" aria-labelledby="pf-tab-qr">
+          <div class="pf-subbar">
+            <span class="pf-bar-title">Canlı Önizlemeler</span>
+            <p class="pf-context">Hazır tema veya WordPress kurulumu olmadan temiz HTML, CSS ve JavaScript ile hazırlanmış mobil menüler.</p>
+          </div>
+
+          <div class="pf-demo-grid">
+            <article class="pf-demo-card">
+              <div class="pf-demo-media">
+                <img
+                  src="assets/showcase/tane-kahve-cover.jpg"
+                  srcset="assets/showcase/tane-kahve-cover-sm.jpg 480w, assets/showcase/tane-kahve-cover.jpg 960w"
+                  sizes="(max-width: 767px) calc(100vw - 40px), 560px"
+                  width="960"
+                  height="536"
+                  alt="Tane Kahve ve Fırın QR menü önizlemesi"
+                  loading="lazy"
+                  decoding="async">
               </div>
-              <h3>Tane Kahve &amp; Fırın</h3>
-              <p>Vektör illüstrasyonlu baskı menü düzeni, iki sütunlu kategori panosu, açık/koyu tema geçişi ve tek dokunuşla Wi-Fi kopyalama.</p>
-              <a class="ticket-link" href="demo/tane-kahve/index.html" target="_blank" rel="noopener">
-                Demoyu canlı aç ↗
-              </a>
-            </div>
-          </article>
-
-          <article class="ticket-card">
-            <div class="ticket-media">
-              <img
-                src="assets/showcase/dokum-burger-cover.jpg"
-                srcset="assets/showcase/dokum-burger-cover-sm.jpg 480w, assets/showcase/dokum-burger-cover.jpg 960w"
-                sizes="(max-width: 767px) calc(100vw - 40px), 560px"
-                width="960"
-                height="536"
-                alt="Döküm Burger QR menü önizlemesi"
-                loading="lazy"
-                decoding="async">
-            </div>
-            <div class="ticket-body">
-              <div class="ticket-meta">
-                <span>PERON 02 · POSTER BURGER MENÜSÜ</span>
-                <span>Bricolage · Archivo</span>
+              <div class="pf-demo-body">
+                <div class="pf-demo-meta">
+                  <span>01 · KAFE QR MENÜ</span>
+                  <span class="pf-pill">Canlı Demo</span>
+                </div>
+                <h3>Tane Kahve &amp; Fırın</h3>
+                <p>Vektör illüstrasyonlu baskı menü düzeni, iki sütunlu kategori panosu ve hızlı Wi-Fi paylaşımı.</p>
+                <ul class="pf-specs">
+                  <li>Düz kod</li>
+                  <li>Açık / Koyu tema</li>
+                  <li>Tek tıkla Wi-Fi</li>
+                </ul>
+                <a class="pf-demo-cta" href="demo/tane-kahve/index.html" target="_blank" rel="noopener">
+                  Canlı demoyu aç ↗
+                </a>
               </div>
-              <h3>Döküm Burger</h3>
-              <p>Orman yeşili zemin, orta krem omurga üzerinde zikzak tabak vitrini, açık/koyu tema geçişi ve gramaj/alerjen filtreleme yapısı.</p>
-              <a class="ticket-link" href="demo/dokum-burger/index.html" target="_blank" rel="noopener">
-                Demoyu canlı aç ↗
-              </a>
-            </div>
-          </article>
-        </div>
+            </article>
 
-        <ul class="spec-strip">
-          <li>WordPress kurmadan düz kod</li>
-          <li>44px mobil dokunma alanı</li>
-          <li>Açık ve koyu tema geçişi</li>
-          <li>Tek tıkla Wi-Fi kopyalama</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- DURAK 03: SOSYAL MEDYA VAGONU -->
-    <section class="station station--sky-tint" id="sosyal-medya" data-station="2" data-label="Sosyal Medya Vagonu" aria-labelledby="social-title">
-      <div class="wrap">
-        <div class="station-head station-head--split">
-          <div>
-            <p class="eyebrow">Durak 03 / 05 · Sosyal Medya Vagonu</p>
-            <h2 id="social-title">Üç sektörden yayına hazır post serileri</h2>
-            <p class="station-lead">Farklı markalar için vagonlar arasında geçiş yaparak hazırlanmış örnek Instagram karelerini inceleyin.</p>
-          </div>
-          <div class="carriage-controls" aria-label="Sektör vagonu seçimi">
-            <div class="sector-tabs" role="tablist" aria-label="Sektör seçimi">
-              <button class="sector-tab is-active" type="button" role="tab" id="tab-elfinans" aria-controls="panel-elfinans" aria-selected="true" tabindex="0">EL Finans</button>
-              <button class="sector-tab" type="button" role="tab" id="tab-lavante" aria-controls="panel-lavante" aria-selected="false" tabindex="-1">Lavante Butik</button>
-              <button class="sector-tab" type="button" role="tab" id="tab-kulgida" aria-controls="panel-kulgida" aria-selected="false" tabindex="-1">Kul Gıda Dağıtım</button>
-            </div>
-            <div class="carriage-arrows">
-              <button class="arrow-btn" id="carriage-prev" type="button" aria-label="Önceki sektör">‹</button>
-              <button class="arrow-btn" id="carriage-next" type="button" aria-label="Sonraki sektör">›</button>
-            </div>
+            <article class="pf-demo-card">
+              <div class="pf-demo-media">
+                <img
+                  src="assets/showcase/dokum-burger-cover.jpg"
+                  srcset="assets/showcase/dokum-burger-cover-sm.jpg 480w, assets/showcase/dokum-burger-cover.jpg 960w"
+                  sizes="(max-width: 767px) calc(100vw - 40px), 560px"
+                  width="960"
+                  height="536"
+                  alt="Döküm Burger QR menü önizlemesi"
+                  loading="lazy"
+                  decoding="async">
+              </div>
+              <div class="pf-demo-body">
+                <div class="pf-demo-meta">
+                  <span>02 · BURGER QR MENÜ</span>
+                  <span class="pf-pill">Canlı Demo</span>
+                </div>
+                <h3>Döküm Burger</h3>
+                <p>Orman yeşili zemin, orta krem omurga üzerinde zikzak tabak vitrini ve akıllı etiket filtreleri.</p>
+                <ul class="pf-specs">
+                  <li>Düz kod</li>
+                  <li>Açık / Koyu tema</li>
+                  <li>Gramaj &amp; alerjen filtresi</li>
+                </ul>
+                <a class="pf-demo-cta" href="demo/dokum-burger/index.html" target="_blank" rel="noopener">
+                  Canlı demoyu aç ↗
+                </a>
+              </div>
+            </article>
           </div>
         </div>
 
-        <div class="carriage-stage">
-          <!-- VAGON 1: EL FİNANS -->
-          <div class="carriage-panel" id="panel-elfinans" role="tabpanel" aria-labelledby="tab-elfinans">
-            <div class="carriage-banner">
-              <span class="badge-tag">FİNTEK · MOBİL UYGULAMA</span>
-              <p>On gönderilik uygulama lansmanı, bütçe limitleri ve bildirim akışı serisinden üç örnek kare.</p>
+        <!-- KATEGORİ 2: SOSYAL MEDYA SERİLERİ -->
+        <div class="pf-panel" id="pf-panel-sosyal" role="tabpanel" aria-labelledby="pf-tab-sosyal" hidden>
+          <div class="pf-subbar">
+            <div class="pf-subtabs" role="tablist" aria-label="Marka seçimi">
+              <button class="pf-subtab is-active" type="button" role="tab" id="tab-elfinans" data-social-group="0" aria-controls="panel-elfinans" aria-selected="true" tabindex="0">EL Finans</button>
+              <button class="pf-subtab" type="button" role="tab" id="tab-lavante" data-social-group="1" aria-controls="panel-lavante" aria-selected="false" tabindex="-1">Lavante Butik</button>
+              <button class="pf-subtab" type="button" role="tab" id="tab-kulgida" data-social-group="2" aria-controls="panel-kulgida" aria-selected="false" tabindex="-1">Kul Gıda Dağıtım</button>
             </div>
-            <div class="poster-grid">
-              <figure class="poster-card">
-                <img src="assets/showcase/el-finans-01.jpg" srcset="assets/showcase/el-finans-01-sm.jpg 480w, assets/showcase/el-finans-01.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="EL Finans mobil uygulama lansman postu" loading="lazy" decoding="async">
-                <figcaption>Lansman karesi · Tek bakışta gelir gider özeti</figcaption>
-              </figure>
-              <figure class="poster-card">
-                <img src="assets/showcase/el-finans-02.jpg" srcset="assets/showcase/el-finans-02-sm.jpg 480w, assets/showcase/el-finans-02.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="EL Finans yapay zeka asistan özelliği postu" loading="lazy" decoding="async">
-                <figcaption>Özellik tanıtımı · Sohbetle hızlı kayıt akışı</figcaption>
-              </figure>
-              <figure class="poster-card">
-                <img src="assets/showcase/el-finans-05.jpg" srcset="assets/showcase/el-finans-05-sm.jpg 480w, assets/showcase/el-finans-05.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="EL Finans aylık bütçe limiti bildirim postu" loading="lazy" decoding="async">
-                <figcaption>Kullanım senaryosu · Bütçe limiti uyarı kartı</figcaption>
-              </figure>
-            </div>
+            <span class="pf-bar-hint">Üç sektörden yayına hazır 4:5 Instagram serileri</span>
           </div>
 
-          <!-- VAGON 2: LAVANTE BUTİK -->
-          <div class="carriage-panel" id="panel-lavante" role="tabpanel" aria-labelledby="tab-lavante" hidden>
-            <div class="carriage-banner">
-              <span class="badge-tag">E-TİCARET · TAKI &amp; AKSESUAR</span>
-              <p>Instagram vitrini, Shopier ve Trendyol mağaza düzeni için hazırlanan ürün ve koleksiyon serileri.</p>
-            </div>
-            <div class="poster-grid">
-              <figure class="poster-card">
-                <img src="assets/showcase/lavante-01.jpg" srcset="assets/showcase/lavante-01-sm.jpg 480w, assets/showcase/lavante-01.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Lavante Butik bileklik ve kolye vitrin postu" loading="lazy" decoding="async">
-                <figcaption>Vitrin serisi · Minimal takı ürün odaklı kadraj</figcaption>
-              </figure>
-              <figure class="poster-card">
-                <img src="assets/showcase/lavante-02.jpg" srcset="assets/showcase/lavante-02-sm.jpg 480w, assets/showcase/lavante-02.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Lavante Butik yakın plan yakut taşlı set postu" loading="lazy" decoding="async">
-                <figcaption>Ürün detayı · Yüksek kontrastlı taş kesimi</figcaption>
-              </figure>
-              <figure class="poster-card">
-                <img src="assets/showcase/lavante-05.jpg" srcset="assets/showcase/lavante-05-sm.jpg 480w, assets/showcase/lavante-05.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Lavante Butik şahmeran zarafeti gönderisi" loading="lazy" decoding="async">
-                <figcaption>Koleksiyon ritmi · Mağaza yönlendirme düzeni</figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <!-- VAGON 3: KUL GIDA DAĞITIM -->
-          <div class="carriage-panel" id="panel-kulgida" role="tabpanel" aria-labelledby="tab-kulgida" hidden>
-            <div class="carriage-banner">
-              <span class="badge-tag">B2B HORECA · TOPTAN TEDARİK</span>
-              <p>Otel, restoran ve kafe satın alma ekipleri için soğuk zincir ve ürün grubu tanıtım serisi.</p>
-            </div>
-            <div class="poster-grid">
-              <figure class="poster-card">
-                <img src="assets/showcase/kul-gida-01.jpg" srcset="assets/showcase/kul-gida-01-sm.jpg 480w, assets/showcase/kul-gida-01.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Kul Gıda soğuk zincir lojistik postu" loading="lazy" decoding="async">
-                <figcaption>Lojistik güveni · Soğuk zincir dağıtım filosu</figcaption>
-              </figure>
-              <figure class="poster-card">
-                <img src="assets/showcase/kul-gida-03.jpg" srcset="assets/showcase/kul-gida-03-sm.jpg 480w, assets/showcase/kul-gida-03.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Kul Gıda süt ve şarküteri grubu postu" loading="lazy" decoding="async">
-                <figcaption>Kategori künyesi · Kahvaltılık ve şarküteri seçkisi</figcaption>
-              </figure>
-              <figure class="poster-card">
-                <img src="assets/showcase/kul-gida-05.jpg" srcset="assets/showcase/kul-gida-05-sm.jpg 480w, assets/showcase/kul-gida-05.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Kul Gıda tek noktadan tedarik kurumsal postu" loading="lazy" decoding="async">
-                <figcaption>Toptan erişim · Tek noktadan eksiksiz tedarik</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DURAK 04: KURGU & REELS VAGONU -->
-    <section class="station station--twilight" id="reels" data-station="3" data-label="Reels Vagonu" aria-labelledby="reels-title">
-      <div class="wrap">
-        <div class="station-head station-head--split">
-          <div>
-            <p class="eyebrow eyebrow--gold">Durak 04 / 05 · Premiere Pro Kurgu ve Reels</p>
-            <h2 id="reels-title">Dokuz dikey Reels üretimi</h2>
-            <p class="station-lead">Gastronomi, mekan, etkinlik, moda ve dijital ürün için ses senkronlu, oynatılabilir 9:16 video kurguları.</p>
-          </div>
-          <div class="carriage-controls" aria-label="Reels kategorisi seçimi">
-            <div class="reels-tabs" role="tablist" aria-label="Reels kategorisi">
-              <button class="reels-tab is-active" type="button" role="tab" id="tab-marka-mekan" aria-controls="panel-marka-mekan" aria-selected="true" tabindex="0">Marka &amp; Mekan</button>
-              <button class="reels-tab" type="button" role="tab" id="tab-moda-tekstil" aria-controls="panel-moda-tekstil" aria-selected="false" tabindex="-1">Moda &amp; Tekstil</button>
-              <button class="reels-tab" type="button" role="tab" id="tab-dijital-taki" aria-controls="panel-dijital-taki" aria-selected="false" tabindex="-1">Dijital &amp; Takı</button>
-            </div>
-            <div class="carriage-arrows">
-              <button class="arrow-btn arrow-btn--dark" id="reels-prev" type="button" aria-label="Önceki Reels grubu">‹</button>
-              <button class="arrow-btn arrow-btn--dark" id="reels-next" type="button" aria-label="Sonraki Reels grubu">›</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="carriage-stage">
-          <!-- GRUP 1: MARKA & MEKAN -->
-          <div class="reels-panel" id="panel-marka-mekan" role="tabpanel" aria-labelledby="tab-marka-mekan">
-            <div class="reels-banner">
-              <span class="badge-tag badge-tag--gold">GASTRONOMİ · KAFE · ETKİNLİK</span>
-              <p>Yerel mekanlar ve sahne etkinlikleri için tempo odaklı kısa tanıtım ve lezzet kurguları.</p>
-            </div>
-            <div class="reels-grid">
-              <article class="reel-card">
-                <div class="reel-frame">
-                  <video controls playsinline preload="none" poster="assets/showcase/saf-antep-poster.jpg" width="720" height="1280">
-                    <source src="assets/videos/saf-antep-reels.mp4" type="video/mp4">
-                  </video>
-                </div>
-                <div class="reel-meta">
-                  <span class="reel-tag">GASTRONOMİ · HIZLI KURGU</span>
-                  <h3>Saf Antep Lezzet Kurgusu</h3>
-                  <p>15 saniye · Yakın plan ürün kesimleri, hızlı tempo ve iştah açan renk düzeni.</p>
-                </div>
-              </article>
-
-              <article class="reel-card">
-                <div class="reel-frame">
-                  <video controls playsinline preload="none" poster="assets/showcase/kahve-evi-1919-poster.jpg" width="720" height="1280">
-                    <source src="assets/videos/kahve-evi-1919-reels.mp4" type="video/mp4">
-                  </video>
-                </div>
-                <div class="reel-meta">
-                  <span class="reel-tag">KAFE · MEKAN TANITIM</span>
-                  <h3>1919 Kahve Evi Tanıtımı</h3>
-                  <p>31 saniye · Barista ve vitrin akışıyla sıcak mekan atmosferi kurgusu.</p>
-                </div>
-              </article>
-
-              <article class="reel-card">
-                <div class="reel-frame">
-                  <video controls playsinline preload="none" poster="assets/showcase/konser-promo-poster.jpg" width="720" height="1280">
-                    <source src="assets/videos/konser-promo-reels.mp4" type="video/mp4">
-                  </video>
-                </div>
-                <div class="reel-meta">
-                  <span class="reel-tag">ETKİNLİK · MOTION KURGU</span>
-                  <h3>Konser &amp; Sahne Tanıtımı</h3>
-                  <p>39 saniye · Sahne ışıkları, müzik senkronu ve hareketli sosyal medya grafikleri.</p>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- GRUP 2: MODA & TEKSTİL -->
-          <div class="reels-panel" id="panel-moda-tekstil" role="tabpanel" aria-labelledby="tab-moda-tekstil" hidden>
-            <div class="reels-banner">
-              <span class="badge-tag badge-tag--gold">MODA · EDİTORYAL · ATÖLYE</span>
-              <p>Giyim markaları ve tekstil atölyeleri için stüdyo ışığı, renk geçişi ve hikaye kurguları.</p>
-            </div>
-            <div class="reels-grid">
-              <article class="reel-card">
-                <div class="reel-frame">
-                  <video controls playsinline preload="none" poster="assets/showcase/ion-giyim-studyo-poster.jpg" width="720" height="1280">
-                    <source src="assets/videos/ion-giyim-studyo-reels.mp4" type="video/mp4">
-                  </video>
-                </div>
-                <div class="reel-meta">
-                  <span class="reel-tag">MODA · EDİTORYAL</span>
-                  <h3>ION Giyim Kampanya Kurgusu</h3>
-                  <p>19 saniye · Stüdyo ışığında koleksiyon akışı, ritmik geçişler ve marka başlığı.</p>
-                </div>
-              </article>
-
-              <article class="reel-card">
-                <div class="reel-frame">
-                  <video controls playsinline preload="none" poster="assets/showcase/ion-giyim-renk-poster.jpg" width="720" height="1280">
-                    <source src="assets/videos/ion-giyim-renk-reels.mp4" type="video/mp4">
-                  </video>
-                </div>
-                <div class="reel-meta">
-                  <span class="reel-tag">MODA · RENK GEÇİŞİ</span>
-                  <h3>ION Giyim Gece Koleksiyonu</h3>
-                  <p>16 saniye · Sıcak renk geçişleri, tempo vurgulu kesimler ve detay çekimleri.</p>
-                </div>
-              </article>
-
-              <article class="reel-card">
-                <div class="reel-frame">
-                  <video controls playsinline preload="none" poster="assets/showcase/tekstil-atolye-poster.jpg" width="720" height="1280">
-                    <source src="assets/videos/tekstil-atolye-reels.mp4" type="video/mp4">
-                  </video>
-                </div>
-                <div class="reel-meta">
-                  <span class="reel-tag">TEKSTİL · ATÖLYE &amp; MODEL</span>
-                  <h3>Tekstil Üretim ve Lookbook</h3>
-                  <p>16 saniye · Atölye dikim sahnelerinden model portresine uzanan kısa hikaye kurgusu.</p>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- GRUP 3: DİJİTAL & TAKI -->
-          <div class="reels-panel" id="panel-dijital-taki" role="tabpanel" aria-labelledby="tab-dijital-taki" hidden>
-            <div class="reels-banner">
-              <span class="badge-tag badge-tag--gold">FİNTEK · E-TİCARET · TAKI</span>
-              <p>Seslendirmeli uygulama tanıtımları, yakın plan ürün kesimleri ve kontrastlı altyazı kurguları.</p>
-            </div>
-            <div class="reels-grid">
-              <article class="reel-card">
-                <div class="reel-frame">
-                  <video controls playsinline preload="none" poster="assets/showcase/el-finans-reels-poster.jpg" width="720" height="1280">
-                    <source src="assets/videos/el-finans-reels.mp4" type="video/mp4">
-                  </video>
-                </div>
-                <div class="reel-meta">
-                  <span class="reel-tag">FINTEK · SESLİ</span>
-                  <h3>EL Finans Tanıtım Reels</h3>
-                  <p>26 saniye · Türkçe seslendirme ve ekran içi hareketli yazı senkronu.</p>
-                </div>
-              </article>
-
-              <article class="reel-card">
-                <div class="reel-frame">
-                  <video controls playsinline preload="none" poster="assets/showcase/lavante-model-poster.jpg" width="720" height="1280">
-                    <source src="assets/videos/lavante-model-reels.mp4" type="video/mp4">
-                  </video>
-                </div>
-                <div class="reel-meta">
-                  <span class="reel-tag">TAKI · RİTİM KURGU</span>
-                  <h3>Lavante Model Çekimi Reels</h3>
-                  <p>25 saniye · Yakın plan takı kesimleri ve sade vitrin başlık akışı.</p>
-                </div>
-              </article>
-
-              <article class="reel-card">
-                <div class="reel-frame">
-                  <video controls playsinline preload="none" poster="assets/showcase/lavante-koleksiyon-poster.jpg" width="720" height="1280">
-                    <source src="assets/videos/lavante-koleksiyon-reels.mp4" type="video/mp4">
-                  </video>
-                </div>
-                <div class="reel-meta">
-                  <span class="reel-tag">KOLEKSİYON · ALTYAZI</span>
-                  <h3>Lavante Koleksiyon Kurgusu</h3>
-                  <p>28 saniye · Ürün geçişleri ve yüksek kontrastlı altyazı yerleşimi.</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DURAK 05: SEFER TARİFESİ & SÜREÇ -->
-    <section class="station station--night-board" id="tarife" data-station="4" data-label="Tarife ve Süreç" aria-labelledby="tarife-title">
-      <div class="wrap">
-        <div class="station-head">
-          <p class="eyebrow eyebrow--gold">Durak 05 / 05 · Sefer Tarifesi ve Süreç</p>
-          <h2 id="tarife-title">Tek paket fiyatlar ve üç adımlı teslim</h2>
-          <p class="station-lead">
-            Karmaşık katmanlar olmadan tüm Bionluk paketleri tek kapsamda sunulur; iletişim ve kurgu süreci doğrudan Gökberk ile yürür.
-          </p>
-        </div>
-
-        <div class="board-layout">
-          <div class="departure-board" aria-label="Bionluk hizmet tarifesi">
-            <div class="board-header">
-              <span>BİONLUK SEFER TARİFESİ</span>
-              <span>TEK PAKET DÜZENİ</span>
-            </div>
-            <ul class="board-rows">
-              <li class="board-row">
-                <div class="row-left">
-                  <span class="line-code">HAT 01</span>
-                  <div>
-                    <h3>Video kurgu</h3>
-                    <p>60 dakikaya kadar ham görüntü, ücretsiz revizyon, Premiere Pro ile genelde 2–3 günde teslim.</p>
+          <div class="carriage-stage">
+            <div class="carriage-panel" id="panel-elfinans" role="tabpanel" aria-labelledby="tab-elfinans">
+              <div class="pf-context-row">
+                <span class="pf-badge">FİNTEK · MOBİL UYGULAMA</span>
+                <p>On gönderilik uygulama lansmanı, bütçe limitleri ve bildirim akışı serisinden üç örnek kare.</p>
+              </div>
+              <div class="pf-poster-grid">
+                <figure class="pf-poster">
+                  <div class="pf-poster-frame">
+                    <img src="assets/showcase/el-finans-01.jpg" srcset="assets/showcase/el-finans-01-sm.jpg 480w, assets/showcase/el-finans-01.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="EL Finans mobil uygulama lansman postu" loading="lazy" decoding="async">
                   </div>
-                </div>
-                <span class="row-price">1000 TL</span>
-              </li>
-              <li class="board-row">
-                <div class="row-left">
-                  <span class="line-code">HAT 02</span>
-                  <div>
-                    <h3>Web sitesi</h3>
-                    <p>WordPress kullanmadan temiz HTML, CSS ve JavaScript ile mobil uyumlu düz kod teslim.</p>
+                  <figcaption>Lansman karesi · Tek bakışta gelir gider özeti</figcaption>
+                </figure>
+                <figure class="pf-poster">
+                  <div class="pf-poster-frame">
+                    <img src="assets/showcase/el-finans-02.jpg" srcset="assets/showcase/el-finans-02-sm.jpg 480w, assets/showcase/el-finans-02.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="EL Finans yapay zeka asistan özelliği postu" loading="lazy" decoding="async">
                   </div>
-                </div>
-                <span class="row-price">15000 TL</span>
-              </li>
-              <li class="board-row">
-                <div class="row-left">
-                  <span class="line-code">HAT 03</span>
-                  <div>
-                    <h3>QR menü demosu</h3>
-                    <p>Kategori sekmeleri, anlık arama, alerjen etiketleri ve işletmeye göre hızlı uyarlama.</p>
+                  <figcaption>Özellik tanıtımı · Sohbetle hızlı kayıt akışı</figcaption>
+                </figure>
+                <figure class="pf-poster">
+                  <div class="pf-poster-frame">
+                    <img src="assets/showcase/el-finans-05.jpg" srcset="assets/showcase/el-finans-05-sm.jpg 480w, assets/showcase/el-finans-05.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="EL Finans aylık bütçe limiti bildirim postu" loading="lazy" decoding="async">
                   </div>
-                </div>
-                <span class="row-price">Düz kod</span>
-              </li>
-              <li class="board-row">
-                <div class="row-left">
-                  <span class="line-code">HAT 04</span>
-                  <div>
-                    <h3>Sosyal medya üretimi</h3>
-                    <p>4+4 üzeri Reels ve post planı, yorum ve DM takibi dahil; kurgu kalitesi ve hızlı iletişime odaklı.</p>
+                  <figcaption>Kullanım senaryosu · Bütçe limiti uyarı kartı</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="carriage-panel" id="panel-lavante" role="tabpanel" aria-labelledby="tab-lavante" hidden>
+              <div class="pf-context-row">
+                <span class="pf-badge">E-TİCARET · TAKI &amp; AKSESUAR</span>
+                <p>Instagram vitrini, Shopier ve Trendyol mağaza düzeni için hazırlanan ürün ve koleksiyon serileri.</p>
+              </div>
+              <div class="pf-poster-grid">
+                <figure class="pf-poster">
+                  <div class="pf-poster-frame">
+                    <img src="assets/showcase/lavante-01.jpg" srcset="assets/showcase/lavante-01-sm.jpg 480w, assets/showcase/lavante-01.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Lavante Butik bileklik ve kolye vitrin postu" loading="lazy" decoding="async">
                   </div>
-                </div>
-                <span class="row-price">12000 TL</span>
-              </li>
-            </ul>
+                  <figcaption>Vitrin serisi · Minimal takı ürün odaklı kadraj</figcaption>
+                </figure>
+                <figure class="pf-poster">
+                  <div class="pf-poster-frame">
+                    <img src="assets/showcase/lavante-02.jpg" srcset="assets/showcase/lavante-02-sm.jpg 480w, assets/showcase/lavante-02.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Lavante Butik yakın plan yakut taşlı set postu" loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Ürün detayı · Yüksek kontrastlı taş kesimi</figcaption>
+                </figure>
+                <figure class="pf-poster">
+                  <div class="pf-poster-frame">
+                    <img src="assets/showcase/lavante-05.jpg" srcset="assets/showcase/lavante-05-sm.jpg 480w, assets/showcase/lavante-05.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Lavante Butik şahmeran zarafeti gönderisi" loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Koleksiyon ritmi · Mağaza yönlendirme düzeni</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="carriage-panel" id="panel-kulgida" role="tabpanel" aria-labelledby="tab-kulgida" hidden>
+              <div class="pf-context-row">
+                <span class="pf-badge">B2B HORECA · TOPTAN TEDARİK</span>
+                <p>Otel, restoran ve kafe satın alma ekipleri için soğuk zincir ve ürün grubu tanıtım serisi.</p>
+              </div>
+              <div class="pf-poster-grid">
+                <figure class="pf-poster">
+                  <div class="pf-poster-frame">
+                    <img src="assets/showcase/kul-gida-01.jpg" srcset="assets/showcase/kul-gida-01-sm.jpg 480w, assets/showcase/kul-gida-01.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Kul Gıda soğuk zincir lojistik postu" loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Lojistik güveni · Soğuk zincir dağıtım filosu</figcaption>
+                </figure>
+                <figure class="pf-poster">
+                  <div class="pf-poster-frame">
+                    <img src="assets/showcase/kul-gida-03.jpg" srcset="assets/showcase/kul-gida-03-sm.jpg 480w, assets/showcase/kul-gida-03.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Kul Gıda süt ve şarküteri grubu postu" loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Kategori künyesi · Kahvaltılık ve şarküteri seçkisi</figcaption>
+                </figure>
+                <figure class="pf-poster">
+                  <div class="pf-poster-frame">
+                    <img src="assets/showcase/kul-gida-05.jpg" srcset="assets/showcase/kul-gida-05-sm.jpg 480w, assets/showcase/kul-gida-05.jpg 720w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="720" height="900" alt="Kul Gıda tek noktadan tedarik kurumsal postu" loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Toptan erişim · Tek noktadan eksiksiz tedarik</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORİ 3: REELS & KURGU -->
+        <div class="pf-panel" id="pf-panel-reels" role="tabpanel" aria-labelledby="pf-tab-reels" hidden>
+          <div class="pf-subbar">
+            <div class="pf-subtabs" role="tablist" aria-label="Reels kategorisi">
+              <button class="pf-subtab is-active" type="button" role="tab" id="tab-marka-mekan" data-reels-group="0" aria-controls="panel-marka-mekan" aria-selected="true" tabindex="0">Marka &amp; Mekan</button>
+              <button class="pf-subtab" type="button" role="tab" id="tab-moda-tekstil" data-reels-group="1" aria-controls="panel-moda-tekstil" aria-selected="false" tabindex="-1">Moda &amp; Tekstil</button>
+              <button class="pf-subtab" type="button" role="tab" id="tab-dijital-taki" data-reels-group="2" aria-controls="panel-dijital-taki" aria-selected="false" tabindex="-1">Dijital &amp; Takı</button>
+            </div>
+            <span class="pf-bar-hint">Ses senkronlu, oynatılabilir 9:16 Premiere Pro kurguları</span>
           </div>
 
-          <div class="route-steps" aria-label="Üç adımlı çalışma süreci">
-            <h3 class="route-heading">Teslim rotası</h3>
-            <ol class="route-list">
-              <li class="route-step">
-                <span class="step-star" aria-hidden="true">✦</span>
-                <div>
-                  <span class="step-num">ADIM 01</span>
-                  <h4>Kapsamı netleştir</h4>
-                  <p>Ham dosyalar, marka renkleri ve içerik hedefleri tek kısa özetle toplanır.</p>
-                </div>
-              </li>
-              <li class="route-step">
-                <span class="step-star" aria-hidden="true">✦</span>
-                <div>
-                  <span class="step-num">ADIM 02</span>
-                  <h4>2–3 günde kurgu veya düz kod üret</h4>
-                  <p>Video kurguda 2–3 günde ilk montaj, web ve QR menüde hazır temadan bağımsız düz kod çıkarılır.</p>
-                </div>
-              </li>
-              <li class="route-step">
-                <span class="step-star" aria-hidden="true">✦</span>
-                <div>
-                  <span class="step-num">ADIM 03</span>
-                  <h4>Revize et ve yayına hazır teslim al</h4>
-                  <p>Geri bildirimler bekletilmeden uygulanır ve tüm dosyalar düzenli klasörlerle teslim edilir.</p>
-                </div>
-              </li>
-            </ol>
+          <div class="pf-cinema-tray">
+            <!-- GRUP 1: MARKA & MEKAN -->
+            <div class="reels-panel" id="panel-marka-mekan" role="tabpanel" aria-labelledby="tab-marka-mekan">
+              <div class="pf-context-row pf-context-row--dark">
+                <span class="pf-badge pf-badge--gold">GASTRONOMİ · KAFE · ETKİNLİK</span>
+                <p>Yerel mekanlar ve sahne etkinlikleri için tempo odaklı kısa tanıtım ve lezzet kurguları.</p>
+              </div>
+              <div class="pf-reels-grid">
+                <article class="pf-reel-card">
+                  <div class="pf-reel-frame">
+                    <video controls playsinline preload="none" poster="assets/showcase/saf-antep-poster.jpg" width="720" height="1280">
+                      <source src="assets/videos/saf-antep-reels.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="pf-reel-meta">
+                    <div class="pf-reel-top">
+                      <span class="pf-reel-tag">GASTRONOMİ · HIZLI KURGU</span>
+                      <span class="pf-duration">15 sn</span>
+                    </div>
+                    <h3>Saf Antep Lezzet Kurgusu</h3>
+                    <p>Yakın plan ürün kesimleri, hızlı tempo ve iştah açan renk düzeni.</p>
+                  </div>
+                </article>
+
+                <article class="pf-reel-card">
+                  <div class="pf-reel-frame">
+                    <video controls playsinline preload="none" poster="assets/showcase/kahve-evi-1919-poster.jpg" width="720" height="1280">
+                      <source src="assets/videos/kahve-evi-1919-reels.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="pf-reel-meta">
+                    <div class="pf-reel-top">
+                      <span class="pf-reel-tag">KAFE · MEKAN TANITIM</span>
+                      <span class="pf-duration">31 sn</span>
+                    </div>
+                    <h3>1919 Kahve Evi Tanıtımı</h3>
+                    <p>Barista ve vitrin akışıyla sıcak mekan atmosferi kurgusu.</p>
+                  </div>
+                </article>
+
+                <article class="pf-reel-card">
+                  <div class="pf-reel-frame">
+                    <video controls playsinline preload="none" poster="assets/showcase/konser-promo-poster.jpg" width="720" height="1280">
+                      <source src="assets/videos/konser-promo-reels.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="pf-reel-meta">
+                    <div class="pf-reel-top">
+                      <span class="pf-reel-tag">ETKİNLİK · MOTION KURGU</span>
+                      <span class="pf-duration">39 sn</span>
+                    </div>
+                    <h3>Konser &amp; Sahne Tanıtımı</h3>
+                    <p>Sahne ışıkları, müzik senkronu ve hareketli sosyal medya grafikleri.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- GRUP 2: MODA & TEKSTİL -->
+            <div class="reels-panel" id="panel-moda-tekstil" role="tabpanel" aria-labelledby="tab-moda-tekstil" hidden>
+              <div class="pf-context-row pf-context-row--dark">
+                <span class="pf-badge pf-badge--gold">MODA · EDİTORYAL · ATÖLYE</span>
+                <p>Giyim markaları ve tekstil atölyeleri için stüdyo ışığı, renk geçişi ve hikaye kurguları.</p>
+              </div>
+              <div class="pf-reels-grid">
+                <article class="pf-reel-card">
+                  <div class="pf-reel-frame">
+                    <video controls playsinline preload="none" poster="assets/showcase/ion-giyim-studyo-poster.jpg" width="720" height="1280">
+                      <source src="assets/videos/ion-giyim-studyo-reels.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="pf-reel-meta">
+                    <div class="pf-reel-top">
+                      <span class="pf-reel-tag">MODA · EDİTORYAL</span>
+                      <span class="pf-duration">19 sn</span>
+                    </div>
+                    <h3>ION Giyim Kampanya Kurgusu</h3>
+                    <p>Stüdyo ışığında koleksiyon akışı, ritmik geçişler ve marka başlığı.</p>
+                  </div>
+                </article>
+
+                <article class="pf-reel-card">
+                  <div class="pf-reel-frame">
+                    <video controls playsinline preload="none" poster="assets/showcase/ion-giyim-renk-poster.jpg" width="720" height="1280">
+                      <source src="assets/videos/ion-giyim-renk-reels.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="pf-reel-meta">
+                    <div class="pf-reel-top">
+                      <span class="pf-reel-tag">MODA · RENK GEÇİŞİ</span>
+                      <span class="pf-duration">16 sn</span>
+                    </div>
+                    <h3>ION Giyim Gece Koleksiyonu</h3>
+                    <p>Sıcak renk geçişleri, tempo vurgulu kesimler ve detay çekimleri.</p>
+                  </div>
+                </article>
+
+                <article class="pf-reel-card">
+                  <div class="pf-reel-frame">
+                    <video controls playsinline preload="none" poster="assets/showcase/tekstil-atolye-poster.jpg" width="720" height="1280">
+                      <source src="assets/videos/tekstil-atolye-reels.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="pf-reel-meta">
+                    <div class="pf-reel-top">
+                      <span class="pf-reel-tag">TEKSTİL · ATÖLYE &amp; MODEL</span>
+                      <span class="pf-duration">16 sn</span>
+                    </div>
+                    <h3>Tekstil Üretim ve Lookbook</h3>
+                    <p>Atölye dikim sahnelerinden model portresine uzanan kısa hikaye kurgusu.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- GRUP 3: DİJİTAL & TAKI -->
+            <div class="reels-panel" id="panel-dijital-taki" role="tabpanel" aria-labelledby="tab-dijital-taki" hidden>
+              <div class="pf-context-row pf-context-row--dark">
+                <span class="pf-badge pf-badge--gold">FİNTEK · E-TİCARET · TAKI</span>
+                <p>Seslendirmeli uygulama tanıtımları, yakın plan ürün kesimleri ve kontrastlı altyazı kurguları.</p>
+              </div>
+              <div class="pf-reels-grid">
+                <article class="pf-reel-card">
+                  <div class="pf-reel-frame">
+                    <video controls playsinline preload="none" poster="assets/showcase/el-finans-reels-poster.jpg" width="720" height="1280">
+                      <source src="assets/videos/el-finans-reels.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="pf-reel-meta">
+                    <div class="pf-reel-top">
+                      <span class="pf-reel-tag">FİNTEK · SESLİ</span>
+                      <span class="pf-duration">26 sn</span>
+                    </div>
+                    <h3>EL Finans Tanıtım Reels</h3>
+                    <p>Türkçe seslendirme ve ekran içi hareketli yazı senkronu.</p>
+                  </div>
+                </article>
+
+                <article class="pf-reel-card">
+                  <div class="pf-reel-frame">
+                    <video controls playsinline preload="none" poster="assets/showcase/lavante-model-poster.jpg" width="720" height="1280">
+                      <source src="assets/videos/lavante-model-reels.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="pf-reel-meta">
+                    <div class="pf-reel-top">
+                      <span class="pf-reel-tag">TAKI · RİTİM KURGU</span>
+                      <span class="pf-duration">25 sn</span>
+                    </div>
+                    <h3>Lavante Model Çekimi Reels</h3>
+                    <p>Yakın plan takı kesimleri ve sade vitrin başlık akışı.</p>
+                  </div>
+                </article>
+
+                <article class="pf-reel-card">
+                  <div class="pf-reel-frame">
+                    <video controls playsinline preload="none" poster="assets/showcase/lavante-koleksiyon-poster.jpg" width="720" height="1280">
+                      <source src="assets/videos/lavante-koleksiyon-reels.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="pf-reel-meta">
+                    <div class="pf-reel-top">
+                      <span class="pf-reel-tag">KOLEKSİYON · ALTYAZI</span>
+                      <span class="pf-duration">28 sn</span>
+                    </div>
+                    <h3>Lavante Koleksiyon Kurgusu</h3>
+                    <p>Ürün geçişleri ve yüksek kontrastlı altyazı yerleşimi.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- SON DURAK: KUTUP YILDIZI GECE EKSPRESİ -->
-    <section class="station station--finale" id="son-durak" data-station="5" data-label="Kutup Yıldızı" aria-labelledby="finale-title">
+    <section class="station station--finale" id="son-durak" data-station="2" data-label="İletişim" aria-labelledby="finale-title">
       <div class="sky-layer" aria-hidden="true">
         <img
           src="assets/scene/sky-night.jpg"
@@ -834,13 +779,10 @@
     <div class="dock-center">
       <div class="dock-dots" role="tablist" aria-label="İstasyonlar">
         <button class="dock-dot" type="button" data-go="0" aria-label="Durak 1: Kalkış"></button>
-        <button class="dock-dot" type="button" data-go="1" aria-label="Durak 2: QR Menü"></button>
-        <button class="dock-dot" type="button" data-go="2" aria-label="Durak 3: Sosyal Medya"></button>
-        <button class="dock-dot" type="button" data-go="3" aria-label="Durak 4: Reels"></button>
-        <button class="dock-dot" type="button" data-go="4" aria-label="Durak 5: Tarife"></button>
-        <button class="dock-dot" type="button" data-go="5" aria-label="Son Durak: Kutup Yıldızı"></button>
+        <button class="dock-dot" type="button" data-go="1" aria-label="Durak 2: Portfolyo"></button>
+        <button class="dock-dot" type="button" data-go="2" aria-label="Son Durak: İletişim"></button>
       </div>
-      <span class="dock-label" id="dock-label">02 / 06 · QR Menü Demoları</span>
+      <span class="dock-label" id="dock-label">02 / 03 · Portfolyo</span>
     </div>
     <button class="dock-btn" id="dock-next" type="button" aria-label="Sonraki durak">›</button>
   </aside>

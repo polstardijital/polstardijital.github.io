@@ -677,7 +677,7 @@ body.train-paused .puff {
 }
 
 .cloud-mist--day {
-  background: linear-gradient(to bottom, transparent 0%, rgba(244, 248, 255, 0.65) 55%, rgba(245, 247, 252, 0.94) 100%);
+  background: linear-gradient(to bottom, transparent 0%, rgba(244, 248, 255, 0.65) 55%, rgba(246, 242, 234, 0.98) 100%);
 }
 
 .cloud-mist--night {
@@ -685,76 +685,231 @@ body.train-paused .puff {
 }
 
 /* =========================================================
-   DURAK 02: QR MENÜ DEMOLARI (LINEN)
+   DURAK 02: BİRLEŞİK PORTFOLYO VİTRİNİ
 ========================================================= */
-.station--linen {
-  background-color: var(--linen);
-  color: var(--linen-ink);
+.station--portfolio {
+  background-color: #F6F2EA;
+  color: #151922;
+  padding: 84px 0 124px;
 }
 
-.station--linen .station-lead {
-  color: var(--linen-muted);
+.station--portfolio .eyebrow {
+  color: #8C5A2B;
 }
 
-.demo-grid {
+.station--portfolio .station-lead {
+  color: #5A544C;
+}
+
+.pf-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #DFD8CA;
+}
+
+.pf-intro {
+  max-width: 560px;
+}
+
+.pf-intro h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(32px, 3.6vw, 48px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.pf-cat-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  background-color: #EBE5D9;
+  border: 1px solid #DFD8CA;
+  padding: 5px;
+  border-radius: 999px;
+}
+
+.pf-cat-tab {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #4A453E;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.pf-cat-tab:hover {
+  color: #151922;
+}
+
+.pf-cat-tab.is-active {
+  background-color: #141923;
+  color: #F6F2EA;
+  box-shadow: 0 4px 14px rgba(11, 14, 20, 0.14);
+}
+
+.pf-count {
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.72;
+  font-variant-numeric: tabular-nums;
+}
+
+.pf-panel {
+  animation: pf-enter 0.24s ease;
+}
+
+@keyframes pf-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pf-subbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.pf-bar-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8C5A2B;
+}
+
+.pf-context,
+.pf-bar-hint {
+  margin: 0;
+  font-size: 14px;
+  color: #5A544C;
+}
+
+.pf-subtabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pf-subtab {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid #DDD5C7;
+  border-radius: 999px;
+  background-color: #FFFFFF;
+  color: #4A453E;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.pf-subtab:hover {
+  border-color: #B4A894;
+  color: #151922;
+}
+
+.pf-subtab.is-active {
+  background-color: #141923;
+  border-color: #141923;
+  color: #FFFFFF;
+}
+
+/* QR Menü Kartları */
+.pf-demo-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 28px;
 }
 
-.ticket-card {
+.pf-demo-card {
   background-color: #FFFFFF;
-  border: 1px solid var(--linen-line);
+  border: 1px solid #E3DCCF;
   border-radius: var(--radius-lg);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 10px 28px rgba(26, 23, 20, 0.05);
-  transition: transform 0.2s ease, border-color 0.2s ease;
+  box-shadow: 0 12px 32px rgba(21, 25, 34, 0.05);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.ticket-card:hover {
+.pf-demo-card:hover {
   transform: translateY(-3px);
   border-color: #C7B99F;
+  box-shadow: 0 16px 36px rgba(21, 25, 34, 0.08);
 }
 
-.ticket-media {
+.pf-demo-media {
   aspect-ratio: 16 / 9;
   background-color: #EAE1D2;
   overflow: hidden;
 }
 
-.ticket-media img {
+.pf-demo-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.45s ease;
 }
 
-.ticket-card:hover .ticket-media img {
+.pf-demo-card:hover .pf-demo-media img {
   transform: scale(1.03);
 }
 
-.ticket-body {
+.pf-demo-body {
   padding: 24px 26px 26px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
   flex: 1;
 }
 
-.ticket-meta {
+.pf-demo-meta {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
   font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.05em;
-  color: #8C4321;
+  letter-spacing: 0.06em;
+  color: #8C5A2B;
 }
 
-.ticket-body h3 {
+.pf-pill {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: #F4EFE4;
+  border: 1px solid #E2D9C8;
+  color: #5C4429;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.pf-demo-body h3 {
   margin: 0;
   font-family: var(--font-display);
   font-size: 26px;
@@ -762,170 +917,120 @@ body.train-paused .puff {
   line-height: 1.2;
 }
 
-.ticket-body p {
+.pf-demo-body p {
   margin: 0;
   font-size: 15px;
-  color: var(--linen-muted);
+  color: #5A544C;
   line-height: 1.55;
 }
 
-.ticket-link {
-  margin-top: auto;
-  padding-top: 8px;
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--linen-ink);
-  text-decoration: underline;
-  text-underline-offset: 5px;
-  text-decoration-color: #C7B99F;
-}
-
-.ticket-link:hover {
-  color: #8C4321;
-  text-decoration-color: #8C4321;
-}
-
-.spec-strip {
-  margin: 28px 0 0;
-  padding: 18px 0 0;
-  border-top: 1px dashed var(--linen-line);
+.pf-specs {
+  margin: 2px 0 6px;
+  padding: 0;
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 28px;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--linen-muted);
-}
-
-.spec-strip li::before {
-  content: "✦ ";
-  color: #8C4321;
-}
-
-/* =========================================================
-   DURAK 03: SOSYAL MEDYA VAGONU (AFTERNOON CLOUD-BLUE)
-========================================================= */
-.station--sky-tint {
-  background-color: var(--sky-tint);
-  color: var(--sky-ink);
-}
-
-.station--sky-tint .eyebrow {
-  color: #274D8A;
-}
-
-.station--sky-tint .station-lead {
-  color: var(--sky-muted);
-}
-
-.carriage-controls {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.sector-tabs {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-  background-color: #DCE5F0;
-  padding: 4px;
-  border-radius: 999px;
-}
-
-.sector-tab {
-  min-height: 44px;
-  padding: 0 18px;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--sky-muted);
-  font-size: 14px;
-  font-weight: 600;
-  transition: background-color 0.18s ease, color 0.18s ease;
-}
-
-.sector-tab.is-active {
-  background-color: #141C2E;
-  color: #FFFFFF;
-}
-
-.carriage-arrows {
-  display: flex;
-  align-items: center;
   gap: 8px;
 }
 
-.arrow-btn {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  border: 1px solid var(--sky-line);
-  background-color: #FFFFFF;
-  color: var(--sky-ink);
-  font-size: 20px;
-  line-height: 1;
-  display: grid;
-  place-items: center;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
+.pf-specs li {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: #F8F5EE;
+  border: 1px solid #E6DFD2;
+  font-size: 12px;
+  font-weight: 500;
+  color: #4A453E;
 }
 
-.arrow-btn:hover {
-  border-color: #274D8A;
-  background-color: #F8FAFD;
+.pf-demo-cta {
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1px solid #141923;
+  background-color: transparent;
+  color: #141923;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.16s ease, color 0.16s ease;
 }
 
-.carriage-banner {
+.pf-demo-cta:hover {
+  background-color: #141923;
+  color: #FFFFFF;
+}
+
+/* Sosyal Medya ve Bağlam Şeritleri */
+.pf-context-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
-  padding: 16px 20px;
-  margin-bottom: 22px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
   background-color: #FFFFFF;
-  border: 1px solid var(--sky-line);
+  border: 1px solid #E3DCCF;
   border-radius: var(--radius-md);
 }
 
-.badge-tag {
-  font-size: 12px;
+.pf-context-row p {
+  margin: 0;
+  font-size: 14px;
+  color: #5A544C;
+}
+
+.pf-context-row--dark {
+  background-color: #161E30;
+  border-color: #253048;
+  margin-bottom: 18px;
+}
+
+.pf-context-row--dark p {
+  color: #C2CEE2;
+}
+
+.pf-badge {
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  color: #274D8A;
+  letter-spacing: 0.07em;
+  color: #8C5A2B;
   white-space: nowrap;
 }
 
-.carriage-banner p {
-  margin: 0;
-  font-size: 15px;
-  color: var(--sky-muted);
+.pf-badge--gold {
+  color: var(--gold);
 }
 
-.poster-grid {
+.pf-poster-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  gap: 22px;
 }
 
-.poster-card {
+.pf-poster {
   margin: 0;
   background-color: #FFFFFF;
-  border: 1px solid var(--sky-line);
-  border-radius: var(--radius-md);
-  overflow: hidden;
+  border: 1px solid #E3DCCF;
+  border-radius: 18px;
+  padding: 10px 10px 0;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 8px 24px rgba(20, 28, 46, 0.05);
+  box-shadow: 0 10px 26px rgba(21, 25, 34, 0.05);
 }
 
-.poster-card img {
+.pf-poster-frame {
+  border-radius: 11px;
+  overflow: hidden;
+  background-color: #EFEAE0;
+}
+
+.pf-poster-frame img {
   width: 100%;
   aspect-ratio: 4 / 5;
   height: auto;
@@ -933,321 +1038,98 @@ body.train-paused .puff {
   object-position: 50% 18%;
 }
 
-.poster-card figcaption {
-  padding: 14px 16px;
+.pf-poster figcaption {
+  padding: 14px 6px 16px;
   font-size: 14px;
   font-weight: 500;
-  color: var(--sky-ink);
-  border-top: 1px solid var(--sky-line);
+  color: #1E2430;
 }
 
-/* =========================================================
-   DURAK 04: REELS VAGONU (TWILIGHT INDIGO)
-========================================================= */
-.station--twilight {
-  background: linear-gradient(180deg, #17233E 0%, #0F172B 100%);
+/* Reels & Kurgu Koyu Gösterim Tepsisi */
+.pf-cinema-tray {
+  background: linear-gradient(180deg, #121826 0%, #0C101A 100%);
+  border: 1px solid #232B3D;
+  border-radius: 22px;
+  padding: 22px;
   color: var(--text-light);
 }
 
-.station--twilight .station-lead {
-  color: #C2CEE2;
-}
-
-.reels-tabs {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-  background-color: #16213A;
-  border: 1px solid #2A3A5E;
-  padding: 4px;
-  border-radius: 999px;
-}
-
-.reels-tab {
-  min-height: 44px;
-  padding: 0 18px;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-  color: #C2CEE2;
-  font-size: 14px;
-  font-weight: 600;
-  transition: background-color 0.18s ease, color 0.18s ease;
-}
-
-.reels-tab.is-active {
-  background-color: var(--gold);
-  color: #0B0E14;
-}
-
-.arrow-btn--dark {
-  background-color: #16213A;
-  border-color: #2A3A5E;
-  color: #F2F4F8;
-}
-
-.arrow-btn--dark:hover {
-  border-color: var(--gold);
-  background-color: #1E2C4C;
-}
-
-.reels-banner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
-  padding: 16px 20px;
-  margin-bottom: 22px;
-  background-color: #16213A;
-  border: 1px solid #2A3A5E;
-  border-radius: var(--radius-md);
-}
-
-.badge-tag--gold {
-  color: var(--gold);
-}
-
-.reels-banner p {
-  margin: 0;
-  font-size: 15px;
-  color: #C2CEE2;
-}
-
-.reels-grid {
+.pf-reels-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  gap: 20px;
 }
 
-.reel-card {
-  background-color: #16213A;
-  border: 1px solid #2A3A5E;
-  border-radius: var(--radius-lg);
-  padding: 18px;
+.pf-reel-card {
+  background-color: #171F31;
+  border: 1px solid #26324B;
+  border-radius: 16px;
+  padding: 14px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
 }
 
-.reel-frame {
+.pf-reel-frame {
   background-color: #080C16;
-  border-radius: var(--radius-md);
-  padding: 10px;
+  border-radius: 12px;
+  padding: 8px;
   display: grid;
   place-items: center;
 }
 
-.reel-frame video {
+.pf-reel-frame video {
   width: 100%;
-  max-width: 260px;
+  max-width: 215px;
   height: auto;
   aspect-ratio: 9 / 16;
-  border-radius: 10px;
+  border-radius: 9px;
   background-color: #080C16;
 }
 
-.reel-meta {
+.pf-reel-meta {
   display: grid;
   gap: 6px;
 }
 
-.reel-tag {
+.pf-reel-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pf-reel-tag {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--gold);
 }
 
-.reel-meta h3 {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: 21px;
-  font-weight: 500;
-  line-height: 1.25;
-}
-
-.reel-meta p {
-  margin: 0;
-  font-size: 14px;
-  color: #B4C1D9;
-}
-
-/* =========================================================
-   DURAK 05: SEFER TARİFESİ & TESLİM ROTASI (DARK POLSTAR)
-========================================================= */
-.station--night-board {
-  background-color: var(--bg-night);
-  color: var(--text-light);
-  border-top: 1px solid var(--border-night);
-}
-
-.station--night-board .station-lead {
-  color: var(--muted-night);
-}
-
-.board-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-  gap: 32px;
-  align-items: start;
-}
-
-.departure-board {
-  background-color: var(--card-night);
-  border: 1px solid var(--border-night);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-}
-
-.board-header {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 14px 24px;
-  background-color: #171E2E;
-  border-bottom: 1px solid var(--border-night);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  color: var(--gold);
-}
-
-.board-rows {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.board-row {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 18px;
-  padding: 20px 24px;
-  border-bottom: 1px solid var(--border-night);
-}
-
-.board-row:last-child {
-  border-bottom: none;
-}
-
-.row-left {
-  display: flex;
-  align-items: flex-start;
-  gap: 14px;
-}
-
-.line-code {
-  flex: none;
-  margin-top: 3px;
-  padding: 3px 8px;
-  border-radius: 6px;
-  border: 1px solid rgba(212, 180, 131, 0.35);
+.pf-duration {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: #0E1422;
+  border: 1px solid #2A3652;
   font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: var(--gold);
-  font-variant-numeric: tabular-nums;
-}
-
-.board-row h3 {
-  margin: 0 0 4px;
-  font-size: 18px;
   font-weight: 600;
-}
-
-.board-row p {
-  margin: 0;
-  font-size: 14px;
-  color: var(--muted-night);
-  max-width: 44ch;
-}
-
-.row-price {
-  flex: none;
-  font-family: var(--font-display);
-  font-size: 21px;
-  font-weight: 500;
-  color: var(--gold);
+  color: #D9E1F2;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 
-.route-steps {
-  background-color: var(--card-night);
-  border: 1px solid var(--border-night);
-  border-radius: var(--radius-lg);
-  padding: 24px 26px;
-}
-
-.route-heading {
-  margin: 0 0 22px;
-  font-family: var(--font-display);
-  font-size: 22px;
-  font-weight: 500;
-}
-
-.route-list {
-  position: relative;
+.pf-reel-meta h3 {
   margin: 0;
-  padding: 0;
-  list-style: none;
-  display: grid;
-  gap: 24px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.25;
 }
 
-.route-list::before {
-  content: "";
-  position: absolute;
-  left: 11px;
-  top: 10px;
-  bottom: 16px;
-  width: 2px;
-  background-color: rgba(212, 180, 131, 0.28);
-}
-
-.route-step {
-  position: relative;
-  display: flex;
-  align-items: flex-start;
-  gap: 16px;
-}
-
-.step-star {
-  flex: none;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background-color: #171E2E;
-  border: 1px solid var(--gold);
-  color: var(--gold);
-  font-size: 12px;
-  display: grid;
-  place-items: center;
-  z-index: 1;
-}
-
-.step-num {
-  display: block;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  color: var(--gold);
-  margin-bottom: 3px;
-}
-
-.route-step h4 {
-  margin: 0 0 4px;
-  font-size: 17px;
-  font-weight: 600;
-}
-
-.route-step p {
+.pf-reel-meta p {
   margin: 0;
   font-size: 14px;
-  color: var(--muted-night);
+  color: #B4C1D9;
 }
 
 /* =========================================================
@@ -1345,13 +1227,13 @@ body.train-paused .puff {
 .route-dock {
   position: fixed;
   left: 50%;
-  bottom: 18px;
+  bottom: 14px;
   transform: translateX(-50%);
   z-index: 90;
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 4px 6px;
+  padding: 6px 10px;
   max-width: calc(100vw - 24px);
   background-color: #121722;
   border: 1px solid #2A354C;
@@ -1439,19 +1321,17 @@ body.train-paused .puff {
    RESPONSIVE BREAKPOINTS
 ========================================================= */
 @media (max-width: 1023px) {
-  .demo-grid,
-  .poster-grid,
-  .reels-grid,
-  .board-layout {
+  .pf-demo-grid,
+  .pf-reels-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .poster-grid {
+  .pf-poster-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .reel-frame video {
-    max-width: 300px;
+  .pf-reel-frame video {
+    max-width: 260px;
   }
 }
 
@@ -1489,9 +1369,26 @@ body.train-paused .puff {
     background: linear-gradient(180deg, rgba(8, 11, 18, 0.68) 0%, rgba(8, 11, 18, 0.42) 60%, transparent 86%);
   }
 
-  .sector-tabs,
-  .reels-tabs {
-    border-radius: var(--radius-md);
+  .pf-head {
+    align-items: flex-start;
+  }
+
+  .pf-cat-tabs {
+    width: 100%;
+    border-radius: 16px;
+    justify-content: space-between;
+  }
+
+  .pf-cat-tab {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 0 12px;
+    font-size: 13px;
+  }
+
+  .pf-cinema-tray {
+    padding: 14px;
+    border-radius: 18px;
   }
 
   .timetable {
@@ -1529,18 +1426,8 @@ body.train-paused .puff {
     height: 52px;
   }
 
-  .poster-grid {
+  .pf-poster-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .board-row {
-    flex-direction: column;
-    gap: 8px;
-    padding: 18px;
-  }
-
-  .row-price {
-    padding-left: 68px;
   }
 
   .dock-dots {
@@ -1555,6 +1442,10 @@ body.train-paused .puff {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .pf-panel {
+    animation: none !important;
   }
 
   .train-runner {
