@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Özel Aliağa Minik Kalpler Anaokulu | Yeni Şakran Çift Ana Dilli Eğitim</title>
+  <meta name="description" content="İzmir Aliağa Yeni Şakran'da 2–6 yaş grubu için İngilizce–Türkçe çift ana dilli eğitim, uzman psikolog desteği, çömlekçi, satranç turnuvası, kodlama ve robotik kodlama atölyeleri.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Özel Aliağa Minik Kalpler Anaokulu">
+  <meta property="og:description" content="İşimiz çocuk, içimiz çocuk. Yeni Şakran'da 2–6 yaş çift ana dilli eğitim, uygulamalı atölyeler ve WhatsApp üzerinden hızlı ön başvuru.">
+  <meta property="og:image" content="share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#FBF5E9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#giris">İçeriğe geç</a>
+
+  <!-- Site açılış animasyonu (çiçek açılımı + marka amblemi + yumuşak dalgalı geçiş) -->
+  <div id="intro-curtain" class="intro-curtain" role="dialog" aria-label="Hoş geldiniz">
+    <button id="intro-skip" class="intro-curtain__skip" type="button">Geç</button>
+    <div class="intro-curtain__stage">
+      <div class="intro-curtain__flower">
+        <svg class="intro-curtain__petals" viewBox="0 0 160 160" aria-hidden="true">
+          <g transform="translate(80,80)">
+            <ellipse cx="0" cy="-48" rx="18" ry="28" fill="#FCDDE5"/>
+            <ellipse cx="0" cy="-48" rx="18" ry="28" fill="#D9F2FA" transform="rotate(60)"/>
+            <ellipse cx="0" cy="-48" rx="18" ry="28" fill="#FDEFD3" transform="rotate(120)"/>
+            <ellipse cx="0" cy="-48" rx="18" ry="28" fill="#FCDDE5" transform="rotate(180)"/>
+            <ellipse cx="0" cy="-48" rx="18" ry="28" fill="#D9F2FA" transform="rotate(240)"/>
+            <ellipse cx="0" cy="-48" rx="18" ry="28" fill="#FDEFD3" transform="rotate(300)"/>
+            <circle cx="-54" cy="-16" r="5" fill="#D82B7E" opacity="0.65"/>
+            <circle cx="56" cy="22" r="5" fill="#31B6DC" opacity="0.7"/>
+            <circle cx="-18" cy="56" r="4" fill="#F2A01F" opacity="0.8"/>
+          </g>
+        </svg>
+        <svg class="intro-curtain__emblem" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#FFFDF9" stroke="#31B6DC" stroke-opacity="0.35" stroke-width="1.6"/>
+          <circle cx="32" cy="14" r="4.5" fill="#E69F24"/>
+          <path d="M21.5 22.5c2.5-3.2 6.1-4.8 10.5-4.8s8 1.6 10.5 4.8" fill="none" stroke="#E69F24" stroke-width="3.6" stroke-linecap="round"/>
+          <circle cx="15" cy="31.5" r="3.8" fill="#166E8E"/>
+          <path d="M12.5 38.5c3.2 9.5 11.2 14.5 19.5 15.5-5.8-3.8-8.8-9.2-8.2-14.2 0.3-2.6-1.8-4.5-4.5-4.1-3.2 0.5-5.6 1.5-6.8 2.8z" fill="#35B5D9"/>
+          <circle cx="49" cy="31.5" r="3.8" fill="#D6337C"/>
+          <path d="M51.5 38.5c-3.2 9.5-11.2 14.5-19.5 15.5 5.8-3.8 8.8-9.2 8.2-14.2-0.3-2.6 1.8-4.5 4.5-4.1 3.2 0.5 5.6 1.5 6.8 2.8z" fill="#D6337C"/>
+          <path d="M32 39.5c-2.6-3.4-7.2-4.6-9.5-2.1-1.9 2.1-1.2 5.9 2.4 8.3L32 50.2l7.1-4.5c3.6-2.4 4.3-6.2 2.4-8.3-2.3-2.5-6.9-1.3-9.5 2.1z" fill="none" stroke="#166E8E" stroke-width="2.4" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <p class="intro-curtain__title">Özel Aliağa Minik Kalpler Anaokulu</p>
+      <p class="intro-curtain__motto">“İşimiz çocuk, içimiz çocuk”</p>
+    </div>
+    <svg class="intro-curtain__wave" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,0 L1440,0 L1440,22 C1310,48 1170,12 1030,30 C880,48 730,10 560,28 C390,46 210,14 0,34 Z" fill="#FBF5E9"/>
+    </svg>
+  </div>
+
+  <!-- Üst Menü -->
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="#giris">
+        <svg class="brand-link__mark" viewBox="0 0 64 64" width="38" height="38" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#FFFDF9" stroke="#166E8E" stroke-opacity="0.18" stroke-width="1.6"/>
+          <circle cx="32" cy="14" r="4.5" fill="#E69F24"/>
+          <path d="M21.5 22.5c2.5-3.2 6.1-4.8 10.5-4.8s8 1.6 10.5 4.8" fill="none" stroke="#E69F24" stroke-width="3.6" stroke-linecap="round"/>
+          <circle cx="15" cy="31.5" r="3.8" fill="#166E8E"/>
+          <path d="M12.5 38.5c3.2 9.5 11.2 14.5 19.5 15.5-5.8-3.8-8.8-9.2-8.2-14.2 0.3-2.6-1.8-4.5-4.5-4.1-3.2 0.5-5.6 1.5-6.8 2.8z" fill="#35B5D9"/>
+          <circle cx="49" cy="31.5" r="3.8" fill="#D6337C"/>
+          <path d="M51.5 38.5c-3.2 9.5-11.2 14.5-19.5 15.5 5.8-3.8 8.8-9.2 8.2-14.2-0.3-2.6 1.8-4.5 4.5-4.1 3.2 0.5 5.6 1.5 6.8 2.8z" fill="#D6337C"/>
+          <path d="M32 39.5c-2.6-3.4-7.2-4.6-9.5-2.1-1.9 2.1-1.2 5.9 2.4 8.3L32 50.2l7.1-4.5c3.6-2.4 4.3-6.2 2.4-8.3-2.3-2.5-6.9-1.3-9.5 2.1z" fill="none" stroke="#166E8E" stroke-width="2.4" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-link__text">
+          <span class="brand-link__name">Minik Kalpler</span>
+          <span class="brand-link__sub">Özel Aliağa Anaokulu · 2–6 Yaş</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana menü">
+        <a href="#egitim" aria-current="page">Eğitim</a>
+        <a href="#gelisim">Psikolog</a>
+        <a href="#etkinlikler">Etkinlikler</a>
+        <a href="#siniflar">Sınıflar</a>
+        <a href="#basvuru">Ön Başvuru</a>
+        <a href="#konum">Konum</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--primary" href="#basvuru">Ön Başvuru</a>
+      </div>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menüyü aç">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <a href="#egitim">Çift Ana Dilli Eğitim</a>
+    <a href="#gelisim">Psikolog Desteği</a>
+    <a href="#etkinlikler">Etkinlikler &amp; Atölyeler</a>
+    <a href="#siniflar">Sınıf Grupları</a>
+    <a href="#basvuru">Ön Başvuru Formu</a>
+    <a href="#konum">Google Haritalar Konumu</a>
+    <a class="btn btn--whatsapp" href="#basvuru">WhatsApp ile Ön Başvuru Yap</a>
+  </div>
+
+  <!-- Sağ Kenar Dikey İlerleme Noktaları -->
+  <nav class="page-dots" aria-label="Sayfa bölümleri">
+    <a href="#giris" aria-label="Giriş" aria-current="page"></a>
+    <a href="#egitim" aria-label="Eğitim Yaklaşımı"></a>
+    <a href="#gelisim" aria-label="Psikolog Desteği"></a>
+    <a href="#etkinlikler" aria-label="Etkinlikler ve Atölyeler"></a>
+    <a href="#siniflar" aria-label="Sınıf Grupları"></a>
+    <a href="#basvuru" aria-label="WhatsApp Ön Başvuru"></a>
+    <a href="#konum" aria-label="Konum ve İletişim"></a>
+  </nav>
+
+  <main>
+    <!-- BANT 1: HERO (#FBF5E9 Sıcak Krem Kağıt) -->
+    <section id="giris" class="band-hero paper-grain" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow eyebrow--pink">Yeni Şakran · Aliağa · 2. Yıl</span>
+          <h1 id="hero-title" class="display-title">Sevgiyle büyüyen minik kalpler.</h1>
+          <blockquote class="hero-quote">
+            <strong>“İşimiz çocuk, içimiz çocuk.”</strong><br>
+            Özel Aliağa Minik Kalpler Anaokulu, Yeni Şakran’da 2–6 yaş grubuna İngilizce–Türkçe çift ana dilli, yaşayarak öğrenme odaklı eğitim sunar.
+          </blockquote>
+          <div class="hero-ctas">
+            <a class="btn btn--whatsapp" href="#basvuru">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.51 2 2.02 6.49 2.02 12.02c0 1.76.46 3.49 1.34 5.01L2 22l5.11-1.34a9.97 9.97 0 0 0 4.93 1.3h.01c5.53 0 10.02-4.49 10.02-10.02A9.96 9.96 0 0 0 12.04 2Zm5.84 14.17c-.25.7-1.45 1.34-2 1.42-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .39 0 .56.01.18.01.42-.07.66.51.25.59.84 2.05.91 2.2.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.08.12.08.7-.17 1.4Z"/></svg>
+              WhatsApp Ön Başvuru
+            </a>
+            <a class="btn btn--soft" href="#etkinlikler">Atölyeleri Keşfet</a>
+          </div>
+          <ul class="hero-facts">
+            <li><span class="dot-swatch" style="background: var(--pink);"></span>Çift Ana Dil (İngilizce–Türkçe)</li>
+            <li><span class="dot-swatch" style="background: var(--teal);"></span>Psikolog Desteği</li>
+            <li><span class="dot-swatch" style="background: var(--amber);"></span>M.E.B. Yüzsüz Gizlilik</li>
+          </ul>
+        </div>
+
+        <div class="hero-art art-vignette">
+          <svg class="flora-float hero-flora-top flora-flutter" viewBox="0 0 80 80" aria-hidden="true">
+            <path d="M40 38c-16-24-34-16-26 2 4 9 18 8 26 2z" fill="#31B6DC" opacity="0.88"/>
+            <path d="M40 38c16-24 34-16 26 2-4 9-18 8-26 2z" fill="#D82B7E" opacity="0.85"/>
+            <path d="M40 42c-12 16-26 10-18-3z" fill="#F2A01F" opacity="0.9"/>
+            <path d="M40 42c12 16 26 10 18-3z" fill="#F2A01F" opacity="0.9"/>
+            <path d="M40 24v30" stroke="#232B3E" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <img src="assets/art/hero-scene.jpg" width="1024" height="1024" alt="Minik Kalpler çiçekli bahçe, ahşap oyun küpleri ve açık hikâye kitabı suluboya illüstrasyonu" fetchpriority="high" decoding="async">
+          <svg class="flora-float hero-flora-bottom flora-sway" viewBox="0 0 80 80" aria-hidden="true">
+            <path d="M38 72c0-20 2-32 4-40" fill="none" stroke="#5E9E64" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="42" cy="24" r="7" fill="#F2A01F"/>
+            <ellipse cx="42" cy="11" rx="6" ry="9" fill="#D82B7E"/>
+            <ellipse cx="54" cy="24" rx="9" ry="6" fill="#D82B7E"/>
+            <ellipse cx="42" cy="37" rx="6" ry="9" fill="#D82B7E"/>
+            <ellipse cx="30" cy="24" rx="9" ry="6" fill="#D82B7E"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organik Dalga Geçişi: Krem -> Beyaz -->
+    <svg class="wave-divider" style="background: var(--cream);" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,26 C180,62 350,8 540,34 C740,60 920,12 1140,38 C1290,54 1380,24 1440,18 L1440,70 L0,70 Z" fill="#FFFFFF"/>
+    </svg>
+
+    <!-- BANT 2: EĞİTİM YAKLAŞIMI (#FFFFFF Kağıt Beyazı) -->
+    <section id="egitim" class="band-story" aria-labelledby="egitim-title" data-reveal>
+      <div class="wrap split-grid">
+        <div class="art-vignette">
+          <img src="assets/art/bilingual-story.jpg" width="1200" height="896" alt="Ahşap masada açık resimli hikâye kitabı, iki dünya küresi, boyalar ve kır çiçekleri suluboya çizimi" loading="lazy" decoding="async">
+        </div>
+        <div>
+          <span class="eyebrow eyebrow--teal">Eğitim Felsefesi</span>
+          <h2 id="egitim-title" class="display-title">Somutlaştırılmış bilgi unutulmaz.</h2>
+          <p>Okulda bilgiyi yalnızca anlatmıyor; oyun, sanat, doğa ve günlük yaşam deneyleriyle çocuğun bizzat dokunarak ve yaşayarak öğrenmesini sağlıyoruz.</p>
+          <div class="pillar-list">
+            <article class="pillar-item">
+              <h3>Çift Ana Dilde Eğitim</h3>
+              <p>İngilizce ve Türkçe günlük oyun akışında doğal biçimde birlikte işlenir.</p>
+            </article>
+            <article class="pillar-item">
+              <h3>Uzman Psikolog Desteği</h3>
+              <p>Uyum sürecinden duygu takibine kadar çocuğa ve aileye düzenli rehberlik.</p>
+            </article>
+            <article class="pillar-item">
+              <h3>Dönem Başı Gözlem</h3>
+              <p>Oyun parkurlarıyla motor, dikkat ve iletişim becerileri yakından izlenir.</p>
+            </article>
+            <article class="pillar-item">
+              <h3>M.E.B. Uyumlu Gizlilik</h3>
+              <p>Kamuya açık hiçbir paylaşımımızda öğrencilerimizin yüzü gösterilmez.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organik Dalga Geçişi: Beyaz -> Gökyüzü Turkuazı -->
+    <svg class="wave-divider" style="background: var(--white);" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,18 C220,56 440,10 690,38 C930,64 1180,10 1440,32 L1440,70 L0,70 Z" fill="#C4EBF2"/>
+    </svg>
+
+    <!-- BANT 3: BULUTLU GÖKYÜZÜ HİKÂYESİ & PSİKOLOG DESTEĞİ (#C4EBF2) -->
+    <section id="gelisim" class="band-sky" aria-labelledby="gelisim-title" data-reveal>
+      <!-- El çizimi suluboya bulut süslemeleri -->
+      <div class="sky-clouds" aria-hidden="true">
+        <div class="wrap">
+          <svg viewBox="0 0 1100 110" width="100%" height="90">
+            <path d="M55,75 c-18,0-28-14-20-26 c4-14 22-22 36-14 c8-18 36-18 46,0 c18-4 32,12 24,28 c4,8-4,12-16,12 z" fill="#FFFFFF" opacity="0.72"/>
+            <path d="M845,66 c-14,0-22-12-16-22 c4-12 20-16 30-10 c8-14 30-14 38,0 c14-2 26,10 18,22 c4,6-4,10-14,10 z" fill="#FFFFFF" opacity="0.68"/>
+            <path d="M475,42 c-10,0-16-8-12-16 c4-8 14-12 22-8 c6-10 22-10 28,0 c10-2 18,6 14,16 c2,4-2,8-10,8 z" fill="#FFFFFF" opacity="0.58"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="sky-stage">
+          <span class="eyebrow eyebrow--pink">Psikolog Desteği &amp; Gelişim Takibi</span>
+          <h2 id="gelisim-title" class="display-title">Her çocuğun hızına saygılı rehberlik.</h2>
+          <p>Okula alışma döneminden akran ilişkilerine, duygu yönetiminden odaklanma becerilerine kadar her öğrenciyi uzman psikolog gözlemiyle destekliyor; gelişim notlarını velilerimizle şeffaf biçimde paylaşıyoruz.</p>
+          <div class="sky-points">
+            <span class="sky-chip">Kademeli Oryantasyon</span>
+            <span class="sky-chip">Birebir Gelişim Gözlemi</span>
+            <span class="sky-chip">Veli Danışma Görüşmeleri</span>
+          </div>
+          <a class="btn btn--primary" href="#basvuru">Tanışma &amp; Görüşme Talep Et</a>
+        </div>
+
+        <div class="sky-meadow-wrap">
+          <img src="assets/art/sky-meadow.jpg" width="1376" height="768" alt="Çiçekli çayır içinde oyuncak kodlama robotu, ahşap satranç atı, çömlek kâsesi ve kelebek suluboya sahnesi" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- Organik Dalga Geçişi: Gökyüzü Turkuazı -> Krem Kağıt -->
+    <svg class="wave-divider" style="background: var(--sky);" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,30 C210,4 420,56 720,28 C1010,2 1230,52 1440,22 L1440,70 L0,70 Z" fill="#FBF5E9"/>
+    </svg>
+
+    <!-- BANT 4: ETKİNLİKLER VE ATÖLYELER (#FBF5E9) -->
+    <section id="etkinlikler" class="band-activities paper-grain" aria-labelledby="etkinlikler-title" data-reveal>
+      <!-- Çevrede yüzen el çizimi yaprak & çiçek grafikleri -->
+      <svg class="flora-float floral-corner-left flora-sway" viewBox="0 0 100 120" aria-hidden="true">
+        <path d="M46 112C48 80 42 52 28 24" fill="none" stroke="#68A36D" stroke-width="3.2" stroke-linecap="round"/>
+        <ellipse cx="22" cy="48" rx="14" ry="8" transform="rotate(-24 22 48)" fill="#9BD39E"/>
+        <ellipse cx="58" cy="64" rx="14" ry="8" transform="rotate(28 58 64)" fill="#7EC284"/>
+        <circle cx="28" cy="22" r="8" fill="#F2A01F"/>
+        <circle cx="16" cy="14" r="7" fill="#D82B7E"/>
+        <circle cx="38" cy="12" r="7" fill="#31B6DC"/>
+        <circle cx="28" cy="34" r="6" fill="#D82B7E"/>
+      </svg>
+
+      <svg class="flora-float floral-corner-right flora-sway" viewBox="0 0 110 120" aria-hidden="true">
+        <path d="M56 110c-2-28 4-54 18-80" fill="none" stroke="#68A36D" stroke-width="3.2" stroke-linecap="round"/>
+        <ellipse cx="42" cy="60" rx="15" ry="8" transform="rotate(-32 42 60)" fill="#F2A01F" opacity="0.72"/>
+        <ellipse cx="78" cy="48" rx="14" ry="8" transform="rotate(26 78 48)" fill="#31B6DC" opacity="0.65"/>
+        <circle cx="76" cy="24" r="8" fill="#D82B7E"/>
+        <circle cx="88" cy="20" r="6" fill="#FCDDE5"/>
+        <circle cx="64" cy="20" r="6" fill="#FCDDE5"/>
+        <circle cx="76" cy="10" r="6" fill="#FCDDE5"/>
+      </svg>
+
+      <div class="wrap">
+        <div class="section-intro">
+          <span class="eyebrow eyebrow--amber">Uygulamalı Atölyeler</span>
+          <h2 id="etkinlikler-title" class="display-title">Keşfederek öğrenilen 8 atölye ve etkinlik</h2>
+          <p>Kodlama ve robotik çalışmalardan çömlekçi tezgâhına, satranç turnuvalarından psikolog rehberliğine uzanan dopdolu okul günleri.</p>
+        </div>
+
+        <!-- Öne Çıkan Yeni Etkinlik Sahneleri -->
+        <div class="spotlight-grid">
+          <article class="spotlight-card">
+            <div class="spotlight-card__art art-vignette">
+              <img src="assets/art/art-robotics-coding.jpg" width="1200" height="896" alt="Ekransız ahşap ve turkuaz kodlama robotu ile yön kartları suluboya çizimi" loading="lazy" decoding="async">
+            </div>
+            <span class="eyebrow eyebrow--teal">Erken Teknoloji &amp; Mantık</span>
+            <h3>Kodlama &amp; Robotik Kodlama</h3>
+            <p>Ekran bağımlılığı yaratmadan ahşap yön blokları, sıralama kartları ve çocuk dostu robotlarla algoritma mantığını oyunlaştırarak öğretiyoruz.</p>
+          </article>
+
+          <article class="spotlight-card">
+            <div class="spotlight-card__art art-vignette">
+              <img src="assets/art/art-pottery-chess.jpg" width="1200" height="896" alt="Mini seramik çömlek çarkı, pembe-mavi kil kaplar ve ahşap satranç takımı suluboya çizimi" loading="lazy" decoding="async">
+            </div>
+            <span class="eyebrow eyebrow--pink">Zanaat &amp; Strateji</span>
+            <h3>Çömlekçi &amp; Satranç Turnuvası</h3>
+            <p>Çömlek tezgâhında kil yoğurup özgün kaplar biçimlendiriyor; ahşap taşlarla strateji kurup okul içi dostça satranç turnuvaları düzenliyoruz.</p>
+          </article>
+        </div>
+
+        <!-- Kategori Filtreleri -->
+        <div class="filter-bar" role="group" aria-label="Etkinlik kategorisi seç">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Tümü (8)</button>
+          <button class="filter-btn" type="button" data-filter="zihin" aria-pressed="false">Zihin &amp; Robotik</button>
+          <button class="filter-btn" type="button" data-filter="sanat" aria-pressed="false">Çömlekçi, Sanat &amp; Yaşam</button>
+          <button class="filter-btn" type="button" data-filter="gelisim" aria-pressed="false">Psikolog &amp; Doğa</button>
+        </div>
+        <p id="activity-filter-status" class="sr-only" aria-live="polite">8 atölye ve etkinlik gösteriliyor.</p>
+
+        <!-- 8 Etkinlik Kartı -->
+        <div class="activity-grid">
+          <article class="activity-card" data-cat="gelisim">
+            <div class="activity-icon activity-icon--pink" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>
+            </div>
+            <h3>Psikolog Desteği</h3>
+            <p>Uyum sürecinden duygusal gelişim gözlemine kadar düzenli psikolog takibi ve veli danışmanlığı.</p>
+          </article>
+
+          <article class="activity-card" data-cat="sanat">
+            <div class="activity-icon activity-icon--amber" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10c0-2 2-3 5-3s5 1 5 3c0 3-1 5-2 7H9c-1-2-2-4-2-7z"/><path d="M8 20h8"/></svg>
+            </div>
+            <h3>Çömlekçi Atölyesi</h3>
+            <p>Doğal kil yoğurma ve el yapımı çömlek boyama ile duyusal keşif ve ince el kası gelişimi.</p>
+          </article>
+
+          <article class="activity-card" data-cat="zihin">
+            <div class="activity-icon activity-icon--teal" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20h8"/><path d="M10 16l1-6-3-2 2-4 3 1 3-1 2 4-3 2 1 6z"/></svg>
+            </div>
+            <h3>Satranç Turnuvası</h3>
+            <p>Sabır, odaklanma ve ileri görüşlülük kazandıran temel satranç dersleri ile minikler turnuvaları.</p>
+          </article>
+
+          <article class="activity-card" data-cat="zihin">
+            <div class="activity-icon activity-icon--teal" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="14" height="11" rx="3"/><path d="M12 3v4"/><circle cx="9.5" cy="12.5" r="1"/><circle cx="14.5" cy="12.5" r="1"/><path d="M9 15.5h6"/></svg>
+            </div>
+            <h3>Kodlama &amp; Robotik</h3>
+            <p>Yön kartları ve sesli/dokunmalı eğitim robotlarıyla ekran olmadan algoritmik düşünme pratiği.</p>
+          </article>
+
+          <article class="activity-card" data-cat="zihin">
+            <div class="activity-icon activity-icon--amber" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><path d="M13 16.5h7M16.5 13v7"/></svg>
+            </div>
+            <h3>Akıl &amp; Zeka Oyunları</h3>
+            <p>Zeka Bahçesi eğitmenleriyle sağ–sol beyin egzersizleri, parkurlar ve oyun temelli matematik.</p>
+          </article>
+
+          <article class="activity-card" data-cat="sanat">
+            <div class="activity-icon activity-icon--pink" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 4.5L19 8.2l-3.5 3.4.8 4.9L12 14.2 7.7 16.5l.8-4.9L5 8.2l4.8-.7z"/></svg>
+            </div>
+            <h3>Drama &amp; Sanat</h3>
+            <p>Sinema Günü rol yapma canlandırmaları, masal anlatımları, Lego ve çok malzemeli çizgi çalışmaları.</p>
+          </article>
+
+          <article class="activity-card" data-cat="gelisim">
+            <div class="activity-icon activity-icon--teal" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 14c-4 0-7-3-7-7 4 0 7 3 7 7z"/><path d="M12 11c0-4 3-7 7-7 0 4-3 7-7 7z"/></svg>
+            </div>
+            <h3>Doğa &amp; Yaz Okulu</h3>
+            <p>Meşe palamutu ekimi, Mantar Atölyesi, bahçe gözlemleri ve yaz döneminde açık hava sulu oyunları.</p>
+          </article>
+
+          <article class="activity-card" data-cat="sanat">
+            <div class="activity-icon activity-icon--amber" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13h14v2a5 5 0 0 1-5 5h-4a5 5 0 0 1-5-5v-2z"/><path d="M8 9c0-1.5 1-2.5 2.5-2.5"/><path d="M13.5 9c0-1.5 1-2.5 2.5-2.5"/></svg>
+            </div>
+            <h3>Mutfak &amp; Günlük Yaşam</h3>
+            <p>Zeytin kurma, turşu yapımı, basit fen deneyleri ve öz bakım alışkanlıklarıyla pratik öğrenme.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organik Dalga Geçişi: Krem -> Pastel Pembe -->
+    <svg class="wave-divider" style="background: var(--cream);" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,20 C260,54 520,6 810,36 C1060,60 1260,18 1440,34 L1440,70 L0,70 Z" fill="#FCDDE5"/>
+    </svg>
+
+    <!-- BANT 5: SINIF GRUPLARI (#FCDDE5 Pastel Pembe) -->
+    <section id="siniflar" class="band-classrooms" aria-labelledby="siniflar-title" data-reveal>
+      <div class="wrap classrooms-layout">
+        <div>
+          <span class="eyebrow eyebrow--pink">2–6 Yaş Sınıf Grupları</span>
+          <h2 id="siniflar-title" class="display-title">Her yaş grubuna özel aydınlık sınıflar.</h2>
+          <p style="margin: 0 0 24px; color: var(--muted);">Öğrencilerimiz yaş ve gelişim gözlemlerine göre Deniz Yıldızı, Çiçekler veya Kelebekler sınıfında eğitim görür.</p>
+
+          <div class="class-cards">
+            <article class="class-card">
+              <div class="class-badge activity-icon--teal" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.2 6.8L12 17.5 6 20.8l1.2-6.8-5-4.8 6.9-.9z"/></svg>
+              </div>
+              <div>
+                <h3>Deniz Yıldızı</h3>
+                <p>Oyun temelli erken okuryazarlık, ilk sosyal paylaşımlar ve çift ana dilli günlük rutinler.</p>
+              </div>
+            </article>
+
+            <article class="class-card">
+              <div class="class-badge activity-icon--pink" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="5.5" r="2.8"/><circle cx="18.2" cy="10" r="2.8"/><circle cx="15.8" cy="17.2" r="2.8"/><circle cx="8.2" cy="17.2" r="2.8"/><circle cx="5.8" cy="10" r="2.8"/></svg>
+              </div>
+              <div>
+                <h3>Çiçekler</h3>
+                <p>Kitap köşesi, çömlek ve sanat masaları, doğa gözlemi ve grup paylaşım atölyeleri.</p>
+              </div>
+            </article>
+
+            <article class="class-card">
+              <div class="class-badge activity-icon--amber" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 11C8 5 2 6 3 11c.5 2.5 3.5 4 6 3-1.5 2.5 0 6 3 4 3 2 4.5-1.5 3-4 2.5 1 5.5-.5 6-3 1-5-5-6-9 0z"/></svg>
+              </div>
+              <div>
+                <h3>Kelebekler</h3>
+                <p>Robotik kodlama, satranç turnuvaları, çizgi çalışmaları ve ilkokula hazırlık etkinlikleri.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="art-vignette">
+          <img src="assets/art/art-garden-welcome.jpg" width="1200" height="896" alt="Pastel ahşap gökkuşağı kemeri, saksıda günebakanlar, deniz yıldızı ve kelebekler suluboya illüstrasyonu" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- Organik Dalga Geçişi: Pastel Pembe -> Beyaz -->
+    <svg class="wave-divider" style="background: var(--blush);" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,26 C240,6 480,58 760,30 C1030,4 1240,46 1440,18 L1440,70 L0,70 Z" fill="#FFFFFF"/>
+    </svg>
+
+    <!-- BANT 6: POTANSİYEL ÖĞRENCİ WHATSAPP ÖN BAŞVURU FORMU (#FFFFFF) -->
+    <section id="basvuru" class="band-apply" aria-labelledby="basvuru-title" data-reveal>
+      <div class="wrap">
+        <div class="section-intro">
+          <span class="eyebrow eyebrow--teal">Kayıt &amp; Ön Başvuru</span>
+          <h2 id="basvuru-title" class="display-title">Potansiyel öğrenci ön başvuru formu</h2>
+          <p>Bilgileri doldurduğunuzda mesajınız hazır biçimde doğrudan WhatsApp hattımıza (0545 387 05 34) yönlendirilir.</p>
+        </div>
+
+        <div class="apply-grid">
+          <form id="wa-application-form" class="wa-form-card" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="wa-parent">Veli Adı Soyadı <span aria-hidden="true">*</span></label>
+                <input id="wa-parent" name="parentName" type="text" autocomplete="name" placeholder="Örn. Ayşe Yılmaz" required aria-describedby="wa-parent-err">
+                <p id="wa-parent-err" class="field__error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="wa-phone">Telefon Numarası <span aria-hidden="true">*</span></label>
+                <input id="wa-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="05XX XXX XX XX" required aria-describedby="wa-phone-err">
+                <p id="wa-phone-err" class="field__error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="wa-child">Öğrenci Adı Soyadı <span aria-hidden="true">*</span></label>
+                <input id="wa-child" name="childName" type="text" autocomplete="off" placeholder="Örn. Can Yılmaz" required aria-describedby="wa-child-err">
+                <p id="wa-child-err" class="field__error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="wa-age">Çocuğun Yaşı <span aria-hidden="true">*</span></label>
+                <select id="wa-age" name="childAge" required aria-describedby="wa-age-err">
+                  <option value="">Seçiniz...</option>
+                  <option value="2 Yaş">2 Yaş</option>
+                  <option value="3 Yaş">3 Yaş</option>
+                  <option value="4 Yaş">4 Yaş</option>
+                  <option value="5 Yaş">5 Yaş</option>
+                  <option value="6 Yaş">6 Yaş</option>
+                </select>
+                <p id="wa-age-err" class="field__error" hidden></p>
+              </div>
+
+              <div class="field field--full">
+                <label for="wa-type">Başvuru Türü <span aria-hidden="true">*</span></label>
+                <select id="wa-type" name="appType" required aria-describedby="wa-type-err">
+                  <option value="Ön Kayıt Başvurusu">Ön Kayıt Başvurusu</option>
+                  <option value="Okul Ziyareti Randevusu">Okul Ziyareti Randevusu</option>
+                  <option value="Yaz Okulu Başvurusu">Yaz Okulu Başvurusu</option>
+                  <option value="Program ve Ücret Bilgisi">Program ve Ücret Bilgisi</option>
+                </select>
+                <p id="wa-type-err" class="field__error" hidden></p>
+              </div>
+
+              <div class="field field--full">
+                <span class="chip-group-label">İlgi Duyduğunuz Alanlar (İsteğe bağlı)</span>
+                <div class="interest-chips" role="group" aria-label="İlgi alanları">
+                  <button class="interest-chip" type="button" aria-pressed="false">Çift Ana Dil</button>
+                  <button class="interest-chip" type="button" aria-pressed="false">Psikolog Desteği</button>
+                  <button class="interest-chip" type="button" aria-pressed="false">Çömlekçi</button>
+                  <button class="interest-chip" type="button" aria-pressed="false">Satranç Turnuvası</button>
+                  <button class="interest-chip" type="button" aria-pressed="false">Robotik Kodlama</button>
+                  <button class="interest-chip" type="button" aria-pressed="false">Yaz Okulu</button>
+                </div>
+              </div>
+
+              <div class="field field--full">
+                <label for="wa-note">Notunuz / Ziyaret Tercihiniz (İsteğe bağlı)</label>
+                <textarea id="wa-note" name="note" placeholder="Tercih ettiğiniz gün veya sormak istediklerinizi yazabilirsiniz."></textarea>
+              </div>
+            </div>
+
+            <div class="wa-submit-row">
+              <button class="btn btn--whatsapp" type="submit">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.51 2 2.02 6.49 2.02 12.02c0 1.76.46 3.49 1.34 5.01L2 22l5.11-1.34a9.97 9.97 0 0 0 4.93 1.3h.01c5.53 0 10.02-4.49 10.02-10.02A9.96 9.96 0 0 0 12.04 2Zm5.84 14.17c-.25.7-1.45 1.34-2 1.42-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .39 0 .56.01.18.01.42-.07.66.51.25.59.84 2.05.91 2.2.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.08.12.08.7-.17 1.4Z"/></svg>
+                WhatsApp ile Başvuruyu Gönder
+              </button>
+            </div>
+            <div id="wa-status" class="wa-status" role="status" aria-live="polite" hidden></div>
+          </form>
+
+          <aside class="apply-guide">
+            <h3>Ön Başvuru Nasıl İlerler?</h3>
+            <ol class="guide-steps">
+              <li>
+                <span class="guide-num">1</span>
+                <div>
+                  <strong>Bilgiler WhatsApp’a düşer</strong>
+                  <span>Gönderdiğiniz form düzenli bir mesaj olarak doğrudan okul hattımıza iletilir.</span>
+                </div>
+              </li>
+              <li>
+                <span class="guide-num">2</span>
+                <div>
+                  <strong>Okul Ziyareti Planlanır</strong>
+                  <span>Sınıfları, bahçeyi ve atölyeleri yerinde görmeniz için randevu saati belirlenir.</span>
+                </div>
+              </li>
+              <li>
+                <span class="guide-num">3</span>
+                <div>
+                  <strong>Psikolog Eşliğinde Uyum</strong>
+                  <span>Yaş grubuna göre sınıf yerleşimi yapılır ve kademeli oryantasyon başlar.</span>
+                </div>
+              </li>
+            </ol>
+
+            <div class="direct-contact-box">
+              <strong>Hızlı Telefon &amp; WhatsApp</strong>
+              <a class="btn btn--teal" href="tel:+905453870534">Ara: 0545 387 05 34</a>
+              <p>Çalışma saatleri ve sınıf kontenjan bilgisi görüşmede paylaşılır.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organik Dalga Geçişi: Beyaz -> Güneş Sarısı Krem -->
+    <svg class="wave-divider" style="background: var(--white);" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,32 C230,6 460,54 740,26 C990,2 1220,48 1440,24 L1440,70 L0,70 Z" fill="#FEF6E4"/>
+    </svg>
+
+    <!-- BANT 7: GOOGLE HARİTALAR KONUM BÖLÜMÜ (#FEF6E4) -->
+    <section id="konum" class="band-location" aria-labelledby="konum-title" data-reveal>
+      <div class="wrap">
+        <div class="section-intro">
+          <span class="eyebrow eyebrow--amber">Ulaşım &amp; Harita</span>
+          <h2 id="konum-title" class="display-title">Yeni Şakran’da okulumuzun konumu</h2>
+          <p>Google Haritalar üzerinden konumumuzu inceleyebilir, tek dokunuşla yol tarifi alabilirsiniz.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="map-frame-card">
+            <iframe
+              title="Özel Aliağa Minik Kalpler Anaokulu Google Haritalar Konumu"
+              src="https://maps.google.com/maps?q=%C3%96zel+Alia%C4%9Fa+Minik+Kalpler+Anaokulu,+%C5%9Eakran+Sayfiye,+%C5%9Eair+Nam%C4%B1k+Kemal+Caddesi+No:91B,+Alia%C4%9Fa,+%C4%B0zmir&hl=tr&z=16&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+          </div>
+
+          <div class="location-card">
+            <dl class="location-list">
+              <div>
+                <dt>Açık Adres</dt>
+                <dd>Şakran Sayfiye Mah., Şair Namık Kemal Cad. No: 91/B<br>35800 Yeni Şakran, Aliağa / İzmir</dd>
+              </div>
+              <div>
+                <dt>Telefon &amp; WhatsApp</dt>
+                <dd><a href="tel:+905453870534">0545 387 05 34</a></dd>
+              </div>
+              <div>
+                <dt>Instagram</dt>
+                <dd><a href="https://www.instagram.com/minikkalpleranaokulu_aliaga/" target="_blank" rel="noopener noreferrer">@minikkalpleranaokulu_aliaga</a></dd>
+              </div>
+            </dl>
+            <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&query=%C3%96zel+Alia%C4%9Fa+Minik+Kalpler+Anaokulu,+%C5%9Eakran+Sayfiye,+%C5%9Eair+Nam%C4%B1k+Kemal+Caddesi+No:91B,+Alia%C4%9Fa,+%C4%B0zmir" target="_blank" rel="noopener noreferrer">
+              Google Haritalar’da Yol Tarifi Al →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Organik Dalga Geçişi: Güneş Sarısı Krem -> Pastel Turkuaz Alt Menü Şeridi -->
+  <svg class="wave-divider" style="background: var(--sunny);" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,26 C260,52 540,8 840,34 C1090,54 1280,14 1440,26 L1440,60 L0,60 Z" fill="#B5E4F3"/>
+  </svg>
+
+  <div class="footer-ribbon" aria-label="Alt gezinti bağlantıları">
+    <div class="wrap footer-ribbon__links">
+      <a href="#giris">Giriş</a>
+      <a href="#egitim">Eğitim Yaklaşımı</a>
+      <a href="#gelisim">Psikolog Desteği</a>
+      <a href="#etkinlikler">Atölyeler</a>
+      <a href="#siniflar">Sınıf Grupları</a>
+      <a href="#basvuru">WhatsApp Ön Başvuru</a>
+      <a href="#konum">Google Haritalar</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-brand">
+        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#FFFDF9"/>
+          <circle cx="32" cy="14" r="4.5" fill="#E69F24"/>
+          <path d="M21.5 22.5c2.5-3.2 6.1-4.8 10.5-4.8s8 1.6 10.5 4.8" fill="none" stroke="#E69F24" stroke-width="3.6" stroke-linecap="round"/>
+          <circle cx="15" cy="31.5" r="3.8" fill="#166E8E"/>
+          <path d="M12.5 38.5c3.2 9.5 11.2 14.5 19.5 15.5-5.8-3.8-8.8-9.2-8.2-14.2 0.3-2.6-1.8-4.5-4.5-4.1-3.2 0.5-5.6 1.5-6.8 2.8z" fill="#35B5D9"/>
+          <circle cx="49" cy="31.5" r="3.8" fill="#D6337C"/>
+          <path d="M51.5 38.5c-3.2 9.5-11.2 14.5-19.5 15.5 5.8-3.8 8.8-9.2 8.2-14.2-0.3-2.6 1.8-4.5 4.5-4.1 3.2 0.5 5.6 1.5 6.8 2.8z" fill="#D6337C"/>
+          <path d="M32 39.5c-2.6-3.4-7.2-4.6-9.5-2.1-1.9 2.1-1.2 5.9 2.4 8.3L32 50.2l7.1-4.5c3.6-2.4 4.3-6.2 2.4-8.3-2.3-2.5-6.9-1.3-9.5 2.1z" fill="none" stroke="#166E8E" stroke-width="2.4" stroke-linejoin="round"/>
+        </svg>
+        <span>Özel Aliağa Minik Kalpler Anaokulu</span>
+      </div>
+      <p class="footer-motto">“İşimiz çocuk, içimiz çocuk” · Yeni Şakran, Aliağa / İzmir</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/minikkalpleranaokulu_aliaga/" target="_blank" rel="noopener noreferrer" aria-label="Instagram sayfamızı aç">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+        </a>
+        <a href="https://wa.me/905453870534" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden yazın">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.51 2 2.02 6.49 2.02 12.02c0 1.76.46 3.49 1.34 5.01L2 22l5.11-1.34a9.97 9.97 0 0 0 4.93 1.3h.01c5.53 0 10.02-4.49 10.02-10.02A9.96 9.96 0 0 0 12.04 2Zm5.84 14.17c-.25.7-1.45 1.34-2 1.42-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .39 0 .56.01.18.01.42-.07.66.51.25.59.84 2.05.91 2.2.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.08.12.08.7-.17 1.4Z"/></svg>
+        </a>
+      </div>
+      <p class="footer-legal">© 2026 Özel Aliağa Minik Kalpler Anaokulu · M.E.B. paylaşım ilkeleri gereğince sitemizde çocuk yüzüne yer verilmemektedir.</p>
+    </div>
+  </footer>
+</body>
+</html>

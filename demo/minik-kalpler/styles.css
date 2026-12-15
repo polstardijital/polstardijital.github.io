@@ -1,0 +1,1461 @@
+/* Özel Aliağa Minik Kalpler Anaokulu — Suluboya Hikâye Kitabı Tasarımı
+   Renkler: Minik Kalpler logo paleti (#D82B7E, #31B6DC, #F2A01F) ve sıcak kağıt zeminleri */
+
+:root {
+  --cream: #FBF5E9;
+  --cream-warm: #FFF8EE;
+  --white: #FFFFFF;
+  --sky: #C4EBF2;
+  --sky-soft: #E5F6FA;
+  --sky-wave: #B5E4F3;
+  --blush: #FCDDE5;
+  --sunny: #FEF6E4;
+
+  --pink: #D82B7E;
+  --pink-btn: #C21F6E;
+  --pink-hover: #A1165A;
+  --plum-footer: #8B1750;
+
+  --teal: #31B6DC;
+  --teal-deep: #127494;
+  --teal-pill: #D9F2FA;
+
+  --amber: #F2A01F;
+  --amber-deep: #9E5E00;
+  --amber-pill: #FDEFD3;
+
+  --whatsapp: #156E3F;
+  --whatsapp-hover: #0F5530;
+
+  --ink: #232B3E;
+  --ink-sky: #153447;
+  --muted: #525C72;
+  --border: rgba(35, 43, 62, 0.12);
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Nunito", system-ui, -apple-system, sans-serif;
+
+  --radius-sm: 14px;
+  --radius-md: 22px;
+  --radius-lg: 32px;
+  --shadow-soft: 0 18px 44px -18px rgba(35, 43, 62, 0.14);
+  --shadow-card: 0 10px 28px -12px rgba(35, 43, 62, 0.1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16.5px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--cream);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--teal-deep);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+  z-index: 200;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 16px;
+}
+
+.wrap {
+  width: min(1140px, calc(100% - 40px));
+  margin-inline: auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* İnce kağıt doku efekti (zero external image, saf SVG noise) */
+.paper-grain {
+  position: relative;
+}
+
+.paper-grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.22;
+  background-image: radial-gradient(rgba(35, 43, 62, 0.05) 1px, transparent 0);
+  background-size: 22px 22px;
+  z-index: 0;
+}
+
+/* ============================================================
+   AÇILIŞ ANİMASYONU PERDESİ (#intro-curtain)
+   ============================================================ */
+.intro-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 20% 22%, rgba(252, 221, 229, 0.55), transparent 44%),
+    radial-gradient(circle at 80% 76%, rgba(196, 235, 242, 0.65), transparent 48%),
+    var(--cream);
+  transition: transform 0.78s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.65s ease;
+  padding: 24px;
+}
+
+.intro-curtain__skip {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  border: 1.5px solid rgba(35, 43, 62, 0.16);
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.intro-curtain__skip:hover {
+  background: #fff;
+  border-color: var(--pink-btn);
+}
+
+.intro-curtain__stage {
+  text-align: center;
+  max-width: 440px;
+}
+
+.intro-curtain__flower {
+  position: relative;
+  width: 148px;
+  height: 148px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  animation: intro-bloom 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.intro-curtain__petals {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation: intro-spin 12s linear infinite;
+}
+
+.intro-curtain__emblem {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  z-index: 2;
+  filter: drop-shadow(0 8px 18px rgba(35, 43, 62, 0.12));
+}
+
+.intro-curtain__title {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(25px, 3.6vw, 34px);
+  line-height: 1.15;
+  color: var(--ink);
+  animation: intro-fade-up 0.65s 0.14s ease both;
+}
+
+.intro-curtain__motto {
+  margin: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 18px;
+  color: var(--pink-btn);
+  animation: intro-fade-up 0.65s 0.28s ease both;
+}
+
+.intro-curtain__wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -44px;
+  height: 46px;
+  width: 100%;
+  pointer-events: none;
+}
+
+.intro-curtain.is-closing {
+  transform: translateY(-110%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.intro-curtain.is-hidden {
+  display: none;
+}
+
+@keyframes intro-bloom {
+  from {
+    opacity: 0;
+    transform: scale(0.72) rotate(-8deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes intro-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes intro-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ============================================================
+   ÜST MENÜ VE MOBİL ÇEKMECE
+   ============================================================ */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  background: rgba(251, 245, 233, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(35, 43, 62, 0.08);
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 76px;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-link__mark {
+  width: 38px;
+  height: 38px;
+}
+
+.brand-link__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.brand-link__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 19px;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.brand-link__sub {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+  color: var(--pink-btn);
+  border-bottom-color: var(--pink-btn);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--white);
+  cursor: pointer;
+}
+
+.mobile-drawer {
+  position: fixed;
+  inset: 76px 0 0;
+  z-index: 88;
+  background: var(--cream);
+  padding: 28px 24px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.mobile-drawer[hidden] {
+  display: none;
+}
+
+.mobile-drawer a {
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  padding: 12px 4px;
+  border-bottom: 1px dashed rgba(35, 43, 62, 0.14);
+}
+
+.mobile-drawer .btn {
+  margin-top: 14px;
+  justify-content: center;
+  min-height: 48px;
+}
+
+/* ============================================================
+   SAĞ KENAR HİKÂYE BÖLÜMÜ NOKTALARI (Masaüstü >= 1100px)
+   ============================================================ */
+.page-dots {
+  position: fixed;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.page-dots a {
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  border: 2px solid rgba(35, 43, 62, 0.34);
+  background: rgba(255, 255, 255, 0.72);
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.page-dots a:hover,
+.page-dots a[aria-current="page"] {
+  transform: scale(1.28);
+  background: var(--pink-btn);
+  border-color: var(--pink-btn);
+}
+
+/* ============================================================
+   GENEL DÜĞMELER VE YAZI ÖLÇEĞİ
+   ============================================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 15px;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn--primary {
+  background: var(--pink-btn);
+  color: #fff;
+  box-shadow: 0 10px 24px -10px rgba(194, 31, 110, 0.55);
+}
+
+.btn--primary:hover {
+  background: var(--pink-hover);
+}
+
+.btn--whatsapp {
+  background: var(--whatsapp);
+  color: #fff;
+  box-shadow: 0 10px 24px -10px rgba(21, 110, 63, 0.5);
+}
+
+.btn--whatsapp:hover {
+  background: var(--whatsapp-hover);
+}
+
+.btn--soft {
+  background: var(--white);
+  color: var(--ink);
+  border-color: rgba(35, 43, 62, 0.18);
+}
+
+.btn--soft:hover {
+  border-color: var(--teal-deep);
+  color: var(--teal-deep);
+}
+
+.btn--teal {
+  background: var(--teal-deep);
+  color: #fff;
+}
+
+.btn--teal:hover {
+  background: #0D5D78;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.eyebrow--pink {
+  background: rgba(216, 43, 126, 0.12);
+  color: var(--pink-hover);
+}
+
+.eyebrow--teal {
+  background: var(--teal-pill);
+  color: var(--teal-deep);
+}
+
+.eyebrow--amber {
+  background: var(--amber-pill);
+  color: var(--amber-deep);
+}
+
+.display-title {
+  margin: 14px 0 18px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  color: var(--ink);
+}
+
+h1.display-title {
+  font-size: clamp(36px, 4.7vw, 54px);
+}
+
+h2.display-title {
+  font-size: clamp(29px, 3.6vw, 42px);
+}
+
+.section-intro {
+  max-width: 660px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.section-intro p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 17.5px;
+}
+
+/* ============================================================
+   ORGANİK KAĞIT GEÇİŞLERİ VE İLLÜSTRASYON HARMANI
+   ============================================================ */
+.wave-divider {
+  display: block;
+  width: 100%;
+  height: clamp(34px, 4.5vw, 66px);
+  margin-top: -1px;
+  position: relative;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.art-vignette {
+  position: relative;
+}
+
+.art-vignette img {
+  width: 100%;
+  height: auto;
+  border-radius: 26px;
+  -webkit-mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000 66%, transparent 99%);
+  mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000 66%, transparent 99%);
+}
+
+/* Çevresel sallanan el çizimi çiçek & kelebek süsleri */
+.flora-float {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.flora-sway {
+  animation: flora-sway 5.5s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.flora-flutter {
+  animation: flora-flutter 6.2s ease-in-out infinite;
+}
+
+@keyframes flora-sway {
+  0%,
+  100% {
+    transform: rotate(-3deg) translateY(0);
+  }
+  50% {
+    transform: rotate(3.5deg) translateY(-4px);
+  }
+}
+
+@keyframes flora-flutter {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate(6px, -8px) rotate(4deg);
+  }
+}
+
+/* ============================================================
+   BANT 1 — HERO (#giris)
+   ============================================================ */
+.band-hero {
+  background: var(--cream);
+  padding: clamp(36px, 5vw, 68px) 0 clamp(30px, 4vw, 48px);
+  position: relative;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 52px);
+}
+
+.hero-quote {
+  margin: 0 0 26px;
+  padding: 0 0 0 22px;
+  border-left: 3.5px solid var(--pink);
+  position: relative;
+  font-size: 17.5px;
+  color: var(--muted);
+}
+
+.hero-quote strong {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-style: italic;
+}
+
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.hero-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.hero-facts li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.dot-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.hero-art {
+  position: relative;
+}
+
+.hero-flora-top {
+  top: 8px;
+  right: 2%;
+  width: 62px;
+}
+
+.hero-flora-bottom {
+  bottom: 12px;
+  left: -18px;
+  width: 62px;
+}
+
+/* ============================================================
+   BANT 2 — EĞİTİM YAKLAŞIMI (#egitim)
+   ============================================================ */
+.band-story {
+  background: var(--white);
+  padding: clamp(48px, 6vw, 82px) 0;
+  position: relative;
+}
+
+.split-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(28px, 4.5vw, 56px);
+}
+
+.pillar-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.pillar-item {
+  background: var(--cream-warm);
+  border: 1.5px solid rgba(35, 43, 62, 0.08);
+  border-radius: var(--radius-sm);
+  padding: 15px 16px;
+}
+
+.pillar-item h3 {
+  margin: 0 0 4px;
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.pillar-item p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ============================================================
+   BANT 3 — GÖKYÜZÜ HİKÂYESİ & PSİKOLOG REHBERLİĞİ (#gelisim)
+   ============================================================ */
+.band-sky {
+  background: var(--sky);
+  color: var(--ink-sky);
+  padding: clamp(48px, 6vw, 72px) 0 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.sky-clouds {
+  position: absolute;
+  top: 14px;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.72;
+}
+
+.sky-stage {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+
+.sky-stage h2 {
+  color: var(--ink-sky);
+}
+
+.sky-stage p {
+  margin: 0 0 24px;
+  font-size: 18px;
+  color: #1D455C;
+}
+
+.sky-points {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.sky-chip {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1.5px solid rgba(18, 116, 148, 0.22);
+  color: var(--ink-sky);
+  border-radius: 999px;
+  padding: 7px 15px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.sky-meadow-wrap {
+  max-width: 900px;
+  margin: 12px auto 0;
+  padding-bottom: 12px;
+}
+
+.sky-meadow-wrap img {
+  -webkit-mask-image: radial-gradient(ellipse 90% 88% at 50% 56%, #000 70%, transparent 99%);
+  mask-image: radial-gradient(ellipse 90% 88% at 50% 56%, #000 70%, transparent 99%);
+}
+
+/* ============================================================
+   BANT 4 — ETKİNLİKLER VE ATÖLYELER (#etkinlikler)
+   ============================================================ */
+.band-activities {
+  background: var(--cream);
+  padding: clamp(54px, 6.5vw, 88px) 0;
+  position: relative;
+}
+
+.floral-corner-left {
+  top: 90px;
+  left: max(10px, calc(50% - 670px));
+  width: 96px;
+}
+
+.floral-corner-right {
+  bottom: 110px;
+  right: max(10px, calc(50% - 670px));
+  width: 104px;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto 32px;
+}
+
+.filter-btn {
+  border: 1.5px solid rgba(35, 43, 62, 0.16);
+  background: var(--white);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 14.5px;
+  min-height: 44px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--pink-btn);
+}
+
+.filter-btn[aria-pressed="true"] {
+  background: var(--pink-btn);
+  border-color: var(--pink-btn);
+  color: #fff;
+}
+
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 44px);
+  margin-bottom: 34px;
+}
+
+.spotlight-card {
+  background: transparent;
+  padding: 4px 6px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.spotlight-card__art img {
+  border-radius: 22px;
+}
+
+.spotlight-card h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.spotlight-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.activity-card {
+  background: var(--white);
+  border: 1.5px solid rgba(35, 43, 62, 0.08);
+  border-radius: var(--radius-md);
+  padding: 22px 20px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-soft);
+}
+
+.activity-card[hidden] {
+  display: none;
+}
+
+.activity-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 4px;
+}
+
+.activity-icon--pink {
+  background: var(--blush);
+  color: var(--pink-btn);
+}
+
+.activity-icon--teal {
+  background: var(--teal-pill);
+  color: var(--teal-deep);
+}
+
+.activity-icon--amber {
+  background: var(--amber-pill);
+  color: var(--amber-deep);
+}
+
+.activity-card h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 19px;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.activity-card p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* ============================================================
+   BANT 5 — SINIF GRUPLARI (#siniflar)
+   ============================================================ */
+.band-classrooms {
+  background: var(--blush);
+  padding: clamp(54px, 6.5vw, 84px) 0;
+  position: relative;
+}
+
+.classrooms-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: clamp(26px, 4vw, 48px);
+}
+
+.class-cards {
+  display: grid;
+  gap: 16px;
+}
+
+.class-card {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1.5px solid rgba(35, 43, 62, 0.08);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.class-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+}
+
+.class-card h3 {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 21px;
+}
+
+.class-card p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+/* ============================================================
+   BANT 6 — ÖN KAYIT VE WHATSAPP BAŞVURU FORMU (#basvuru)
+   ============================================================ */
+.band-apply {
+  background: var(--white);
+  padding: clamp(54px, 6.5vw, 86px) 0;
+  position: relative;
+}
+
+.apply-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+  gap: clamp(24px, 4vw, 46px);
+  align-items: start;
+}
+
+.wa-form-card {
+  background: var(--cream-warm);
+  border: 1.5px solid rgba(35, 43, 62, 0.1);
+  border-radius: var(--radius-lg);
+  padding: clamp(22px, 3vw, 34px);
+  box-shadow: var(--shadow-card);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field--full {
+  grid-column: 1 / -1;
+}
+
+.field label,
+.chip-group-label {
+  font-weight: 800;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: 1.5px solid rgba(35, 43, 62, 0.18);
+  background: var(--white);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.field textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--teal-deep);
+  box-shadow: 0 0 0 3px rgba(49, 182, 220, 0.25);
+}
+
+.field__error {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--pink-hover);
+}
+
+.interest-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.interest-chip {
+  min-height: 38px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(35, 43, 62, 0.18);
+  background: var(--white);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.interest-chip[aria-pressed="true"] {
+  background: var(--teal-pill);
+  border-color: var(--teal-deep);
+  color: var(--teal-deep);
+}
+
+.wa-submit-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.wa-status {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  background: #E8F6EE;
+  border: 1.5px solid rgba(21, 110, 63, 0.28);
+  color: #0F5530;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+
+.wa-status[hidden] {
+  display: none;
+}
+
+.wa-status__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  color: #0B4626;
+  text-decoration: underline;
+  font-weight: 800;
+}
+
+.apply-guide {
+  background: var(--sky-soft);
+  border: 1.5px solid rgba(18, 116, 148, 0.18);
+  border-radius: var(--radius-lg);
+  padding: clamp(22px, 3vw, 30px);
+}
+
+.apply-guide h3 {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: 23px;
+}
+
+.guide-steps {
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+
+.guide-steps li {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.guide-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--teal-deep);
+  font-weight: 800;
+  font-size: 14px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 4px 10px rgba(18, 116, 148, 0.15);
+}
+
+.guide-steps strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.guide-steps span {
+  font-size: 14px;
+  color: var(--ink-sky);
+}
+
+.direct-contact-box {
+  background: var(--white);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  display: grid;
+  gap: 8px;
+}
+
+.direct-contact-box p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+/* ============================================================
+   BANT 7 — GOOGLE HARİTALAR KONUM BÖLÜMÜ (#konum)
+   ============================================================ */
+.band-location {
+  background: var(--sunny);
+  padding: clamp(54px, 6.5vw, 84px) 0 clamp(60px, 7vw, 90px);
+  position: relative;
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: 26px;
+  align-items: stretch;
+}
+
+.map-frame-card {
+  background: var(--white);
+  border: 1.5px solid rgba(35, 43, 62, 0.12);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  min-height: 380px;
+}
+
+.map-frame-card iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  border: 0;
+}
+
+.location-card {
+  background: var(--white);
+  border: 1.5px solid rgba(35, 43, 62, 0.1);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.location-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 16px;
+}
+
+.location-list dt {
+  font-size: 12.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--teal-deep);
+  margin-bottom: 3px;
+}
+
+.location-list dd {
+  margin: 0;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.location-list dd a {
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(35, 43, 62, 0.25);
+}
+
+.location-list dd a:hover {
+  color: var(--pink-btn);
+  border-bottom-color: var(--pink-btn);
+}
+
+/* ============================================================
+   İKİ ŞERİTLİ HİKÂYE KİTABI ALT BİLGİ (Footer)
+   ============================================================ */
+.footer-ribbon {
+  background: var(--sky-wave);
+  padding: 18px 0;
+  color: var(--ink-sky);
+}
+
+.footer-ribbon__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 28px;
+}
+
+.footer-ribbon__links a {
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 14.5px;
+}
+
+.footer-ribbon__links a:hover {
+  color: var(--pink-hover);
+}
+
+.site-footer {
+  background: var(--plum-footer);
+  color: #FFF7FA;
+  padding: 36px 0 32px;
+  text-align: center;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.footer-brand span {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.footer-motto {
+  margin: 0 0 18px;
+  font-size: 15px;
+  color: rgba(255, 247, 250, 0.86);
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.footer-socials a {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.footer-socials a:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateY(-2px);
+}
+
+.footer-legal {
+  margin: 0;
+  font-size: 13px;
+  color: rgba(255, 247, 250, 0.78);
+}
+
+/* ============================================================
+   KAYDIRMA GİRİŞ ANİMASYONLARI VE DUYARLI KIRILIMLAR
+   ============================================================ */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 1099px) {
+  .page-dots {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .activity-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .floral-corner-left,
+  .floral-corner-right {
+    display: none;
+  }
+}
+
+@media (max-width: 980px) {
+  .nav-links,
+  .nav-actions {
+    display: none;
+  }
+  .nav-toggle {
+    display: inline-flex;
+  }
+  .hero-grid,
+  .split-grid,
+  .spotlight-grid,
+  .classrooms-layout,
+  .apply-grid,
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-art {
+    order: -1;
+    max-width: 520px;
+    margin-inline: auto;
+  }
+  .map-frame-card,
+  .map-frame-card iframe {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 600px) {
+  .wrap {
+    width: calc(100% - 28px);
+  }
+  .pillar-list,
+  .activity-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-ctas .btn,
+  .wa-submit-row .btn {
+    width: 100%;
+  }
+  .class-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .intro-curtain,
+  .intro-curtain__flower,
+  .intro-curtain__petals,
+  .intro-curtain__title,
+  .intro-curtain__motto,
+  .flora-sway,
+  .flora-flutter,
+  [data-reveal] {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

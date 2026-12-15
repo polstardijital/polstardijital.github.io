@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Özel Aliağa Minik Kalpler Anaokulu logosu">
+  <circle cx="32" cy="32" r="30" fill="#FFFDF9" stroke="#166E8E" stroke-opacity="0.16" stroke-width="1.5"/>
+  <!-- Üst merkez figür (Güneş kehribarı) -->
+  <circle cx="32" cy="14" r="4.5" fill="#E69F24"/>
+  <path d="M21.5 22.5c2.5-3.2 6.1-4.8 10.5-4.8s8 1.6 10.5 4.8" fill="none" stroke="#E69F24" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Sol kucaklayıcı figür (Kıyı turkuazı) -->
+  <circle cx="15" cy="31.5" r="3.8" fill="#166E8E"/>
+  <path d="M12.5 38.5c3.2 9.5 11.2 14.5 19.5 15.5-5.8-3.8-8.8-9.2-8.2-14.2 0.3-2.6-1.8-4.5-4.5-4.1-3.2 0.5-5.6 1.5-6.8 2.8z" fill="#35B5D9"/>
+  <!-- Sağ kucaklayıcı figür (Ahududu pembe) -->
+  <circle cx="49" cy="31.5" r="3.8" fill="#D6337C"/>
+  <path d="M51.5 38.5c-3.2 9.5-11.2 14.5-19.5 15.5 5.8-3.8 8.8-9.2 8.2-14.2-0.3-2.6 1.8-4.5 4.5-4.1 3.2 0.5 5.6 1.5 6.8 2.8z" fill="#D6337C"/>
+  <!-- Merkez açık kitap ve kalp çizgisi -->
+  <path d="M32 39.5c-2.6-3.4-7.2-4.6-9.5-2.1-1.9 2.1-1.2 5.9 2.4 8.3L32 50.2l7.1-4.5c3.6-2.4 4.3-6.2 2.4-8.3-2.3-2.5-6.9-1.3-9.5 2.1z" fill="none" stroke="#166E8E" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

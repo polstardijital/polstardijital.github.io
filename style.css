@@ -397,7 +397,7 @@ button {
   align-items: flex-start;
   justify-content: space-between;
   gap: 8px;
-  max-width: 470px;
+  max-width: 540px;
   padding-top: 2px;
   margin-bottom: 26px;
 }
@@ -677,7 +677,7 @@ body.train-paused .puff {
 }
 
 .cloud-mist--day {
-  background: linear-gradient(to bottom, transparent 0%, rgba(244, 248, 255, 0.65) 55%, rgba(245, 247, 252, 0.94) 100%);
+  background: linear-gradient(to bottom, transparent 0%, rgba(244, 248, 255, 0.65) 55%, rgba(250, 248, 244, 0.96) 100%);
 }
 
 .cloud-mist--night {
@@ -685,7 +685,144 @@ body.train-paused .puff {
 }
 
 /* =========================================================
-   DURAK 02: QR MENÜ DEMOLARI (LINEN)
+   DURAK 02: WEB SİTELERİ (IVORY GALLERY)
+========================================================= */
+.station--ivory {
+  background-color: #FAF8F4;
+  color: #16181F;
+  border-bottom: 1px solid #E7E0D3;
+}
+
+.station--ivory .station-lead {
+  color: #59554E;
+}
+
+.web-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.web-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E4DDD0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 28px rgba(22, 24, 31, 0.05);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.web-card:hover {
+  transform: translateY(-3px);
+  border-color: #C7B99F;
+}
+
+.web-chrome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  background-color: #F4F0E8;
+  border-bottom: 1px solid #E4DDD0;
+}
+
+.web-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.web-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #CFC6B7;
+}
+
+.web-domain {
+  font-size: 12px;
+  font-weight: 600;
+  color: #59554E;
+  font-variant-numeric: tabular-nums;
+}
+
+.web-media {
+  display: block;
+  aspect-ratio: 16 / 9;
+  background-color: #EAE4D9;
+  overflow: hidden;
+  border-bottom: 1px solid #ECE6DA;
+}
+
+.web-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0%;
+  transition: transform 0.45s ease;
+}
+
+.web-card:hover .web-media img {
+  transform: scale(1.02);
+}
+
+.web-body {
+  padding: 22px 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.web-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #8C4321;
+}
+
+.web-status {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background-color: #EEF5F0;
+  border: 1px solid #C9DFCF;
+  color: #1F5B35;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.web-status--demo {
+  background-color: #F5EFE4;
+  border-color: #E2D5BE;
+  color: #6B4A23;
+}
+
+.web-body h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.web-body p {
+  margin: 0;
+  font-size: 15px;
+  color: #59554E;
+  line-height: 1.55;
+}
+
+/* =========================================================
+   DURAK 03: QR MENÜ DEMOLARI (LINEN)
 ========================================================= */
 .station--linen {
   background-color: var(--linen);
@@ -1429,6 +1566,7 @@ body.train-paused .puff {
    RESPONSIVE BREAKPOINTS
 ========================================================= */
 @media (max-width: 1023px) {
+  .web-grid,
   .demo-grid,
   .poster-grid,
   .reels-grid,
@@ -1486,11 +1624,11 @@ body.train-paused .puff {
 
   .timetable {
     max-width: 100%;
-    gap: 2px;
+    gap: 0;
   }
 
   .tt-code {
-    font-size: 10px;
+    font-size: 9.5px;
   }
 
   .viaduct-stage {
