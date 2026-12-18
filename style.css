@@ -821,6 +821,18 @@ body.train-paused .puff {
   line-height: 1.55;
 }
 
+.web-links {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.web-links .ticket-link {
+  margin-top: 0;
+}
+
 /* =========================================================
    DURAK 03: QR MENÜ DEMOLARI (LINEN)
 ========================================================= */
