@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr" data-type="place">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <meta name="theme-color" content="#7A3E48">
+  <title>Lina Beauty &amp; Nail Atelier — Bakım ve Tırnak Atölyesi</title>
+  <meta name="description" content="Tırnak bakımı, cilt terapisi, kaş tasarımı ve WhatsApp randevu akışını tek sayfada sunan güzellik salonu önizleme sitesi.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#giris">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
+            <path d="M12 2L14.3 9.7L22 12L14.3 14.3L12 22L9.7 14.3L2 12L9.7 9.7Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong data-bind="brand">Lina Beauty &amp; Nail Atelier</strong>
+          <small data-bind="subtitle">Tırnak · Cilt · Bakım</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Bölümler">
+        <a href="#mekan">Atölye</a>
+        <a href="#islemler">İşlemler</a>
+        <a href="#sorular">Sorular</a>
+        <a href="#randevu">Randevu</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn-primary" href="#randevu">Randevu Al</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menüyü aç">
+          <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+            <path d="M3 6h14M3 14h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#mekan">Atölye</a>
+      <a href="#islemler">İşlemler</a>
+      <a href="#sorular">Sorular</a>
+      <a href="#randevu">Randevu Al</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- BÖLÜM 1: HERO -->
+    <section class="hero-section" id="giris">
+      <div class="wrap hero-grid">
+        <div class="hero-copy" data-enter>
+          <p class="eyebrow" data-bind="hero.eyebrow">Etiler · Bakım ve Tırnak Atölyesi</p>
+          <h1 data-bind="hero.title">Sakin bir randevu, temiz ve özenli bakım.</h1>
+          <p class="hero-lead" data-bind="hero.lead">
+            Protez tırnak, medikal manikür, bariyer odaklı cilt bakımı ve kaş tasarımını hijyenik tek randevu düzeniyle sunuyoruz.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#randevu">WhatsApp Randevu Talebi</a>
+            <a class="btn-outline" href="#islemler">İşlemleri İncele</a>
+          </div>
+          <ul class="hero-pills" id="hero-pills"></ul>
+        </div>
+
+        <div class="hero-media" data-enter>
+          <img
+            src="assets/photos/hero-atelier.jpg"
+            srcset="assets/photos/hero-atelier-sm.jpg 640w, assets/photos/hero-atelier.jpg 1280w"
+            sizes="(max-width: 959px) calc(100vw - 32px), 620px"
+            width="1280"
+            height="720"
+            alt="Doğal ışık alan traverten tezgahlı ve kemer aynalı minimalist güzellik ve tırnak salonu"
+            fetchpriority="high"
+            decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 2: ATÖLYE ALANLARI -->
+    <section class="section-band section-band--white" id="mekan" aria-labelledby="mekan-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Atölye Ortamı</p>
+          <h2 id="mekan-title">Her seans için ayrı hazırlanan sakin alanlar</h2>
+          <p class="section-lead">Kalabalık ve gürültüden uzak, yalnızca randevulu misafirleri ağırlayan üç bakım bölümü.</p>
+        </div>
+
+        <div class="spaces-grid" id="spaces-grid"></div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 3: İŞLEM MENÜSÜ -->
+    <section class="section-band" id="islemler" aria-labelledby="islemler-title">
+      <div class="wrap">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow">İşlem Seçkisi</p>
+            <h2 id="islemler-title">İstediğiniz işlemi seçip doğrudan randevuya ekleyin</h2>
+          </div>
+          <div class="category-tabs" id="category-tabs" role="tablist" aria-label="İşlem kategorileri"></div>
+        </div>
+
+        <div class="menu-board" id="menu-board" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 4: SIK SORULAN SORULAR -->
+    <section class="section-band section-band--white" id="sorular" aria-labelledby="sorular-title">
+      <div class="wrap faq-layout">
+        <div class="section-head">
+          <p class="eyebrow">Merak Edilenler</p>
+          <h2 id="sorular-title">Randevu öncesi bilmeniz gerekenler</h2>
+          <p class="section-lead">Hijyen, randevu değişikliği ve seans sonrası bakım düzeniyle ilgili üç kısa yanıt.</p>
+        </div>
+
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 5: WHATSAPP RANDEVU VE KONUM -->
+    <section class="section-band section-band--plum" id="randevu" aria-labelledby="randevu-title">
+      <div class="wrap booking-grid">
+        <div class="booking-info">
+          <p class="eyebrow eyebrow--champagne">Hızlı Randevu</p>
+          <h2 id="randevu-title">Tek mesajla uygun saatleri öğrenin</h2>
+          <p class="booking-lead">
+            İşleminizi ve size uyan gün dilimini seçin; hazırlanan mesaj doğrudan WhatsApp sohbetine aktarılır.
+          </p>
+
+          <dl class="studio-facts">
+            <div>
+              <dt>Konum</dt>
+              <dd data-bind="district">Etiler, Beşiktaş · İstanbul</dd>
+            </div>
+            <div>
+              <dt>Çalışma Saatleri</dt>
+              <dd data-bind="hours">Salı – Pazar · 10.00 – 20.00</dd>
+            </div>
+            <div>
+              <dt>E-posta</dt>
+              <dd data-bind="email">ornek@linabeauty.example</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="booking-form" id="booking-form" novalidate>
+          <div class="field">
+            <label for="guest-name">Adınız Soyadınız</label>
+            <input id="guest-name" name="name" type="text" placeholder="Örn. Zeynep Kaya" required>
+          </div>
+
+          <div class="field">
+            <label for="service-select">Seçilen İşlem</label>
+            <select id="service-select" name="service" required></select>
+          </div>
+
+          <div class="field">
+            <label for="time-select">Tercih Edilen Zaman Dilimi</label>
+            <select id="time-select" name="time">
+              <option value="Hafta içi sabah (10.00–13.00)">Hafta içi sabah (10.00–13.00)</option>
+              <option value="Hafta içi öğleden sonra (13.00–17.00)">Hafta içi öğleden sonra (13.00–17.00)</option>
+              <option value="Hafta içi akşam (17.00–20.00)">Hafta içi akşam (17.00–20.00)</option>
+              <option value="Hafta sonu (10.00–18.00)">Hafta sonu (10.00–18.00)</option>
+            </select>
+          </div>
+
+          <p class="form-error" id="form-error" role="alert" hidden>Lütfen adınızı yazın.</p>
+
+          <button class="btn-primary btn-primary--full" type="submit">WhatsApp Mesajını Hazırla</button>
+
+          <div class="wa-preview" id="wa-preview" hidden>
+            <p class="wa-preview-label">Hazır WhatsApp mesajı:</p>
+            <p class="wa-preview-text" id="wa-preview-text"></p>
+            <button class="btn-copy" id="copy-wa-btn" type="button">Mesajı kopyala</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span data-bind="brand">Lina Beauty &amp; Nail Atelier</span>
+      <span>Önizleme: Polstar Dijital · Düz kod güzellik salonu demo şablonu</span>
+    </div>
+  </footer>
+
+  <script src="site-data.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

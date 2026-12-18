@@ -1223,6 +1223,106 @@ body.train-paused .puff {
   color: #B4C1D9;
 }
 
+.youtube-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.yt-frame {
+  background-color: #080C16;
+  border-radius: var(--radius-md);
+  padding: 10px;
+}
+
+.yt-frame video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  background-color: #080C16;
+}
+
+.yt-ref-stage {
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #0D1426 0%, #192542 100%);
+  border: 1px solid #2A3A5E;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.yt-ref-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.yt-ref-star {
+  color: var(--gold);
+  font-size: 18px;
+}
+
+.yt-ref-handle {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 180, 131, 0.35);
+}
+
+.yt-ref-title {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 500;
+  color: #FFFFFF;
+}
+
+.yt-ref-sub {
+  margin: 0;
+  font-size: 14px;
+  color: #B4C1D9;
+}
+
+.yt-ref-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.yt-ref-pills span {
+  font-size: 12px;
+  font-weight: 600;
+  color: #E2E8F0;
+  background-color: rgba(11, 14, 20, 0.55);
+  border: 1px solid #2A3A5E;
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+
+.yt-link {
+  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.yt-link:hover {
+  color: #E6CB9F;
+}
+
 /* =========================================================
    DURAK 05: HİZMETLER & TESLİM ROTASI (DARK POLSTAR)
 ========================================================= */
@@ -1582,6 +1682,7 @@ body.train-paused .puff {
   .demo-grid,
   .poster-grid,
   .reels-grid,
+  .youtube-grid,
   .board-layout {
     grid-template-columns: minmax(0, 1fr);
   }
