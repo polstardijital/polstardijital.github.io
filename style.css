@@ -208,6 +208,18 @@ button {
   background-color: #F6EED9;
 }
 
+.nav-cta--ghost {
+  background-color: rgba(11, 14, 20, 0.72);
+  color: #F2F4F8;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.nav-cta--ghost:hover {
+  background-color: rgba(212, 180, 131, 0.22);
+  border-color: rgba(212, 180, 131, 0.65);
+  color: #FFFFFF;
+}
+
 .nav-toggle {
   display: none;
   width: 44px;
